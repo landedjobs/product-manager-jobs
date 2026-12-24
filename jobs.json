@@ -1,5 +1,777 @@
 [
   {
+    "dedupeKey": "job:c5fbdbcf-826f-49a3-b737-8527de050559",
+    "companyId": "company_9443de2e1010fe6ee34f4c6b39ca2846",
+    "company": "Harvey",
+    "companyDomain": "harvey.ai",
+    "role": "Senior Group Product Manager",
+    "applyUrl": "https://www.landed.jobs/jobs/c5fbdbcf-826f-49a3-b737-8527de050559?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Ac5fbdbcf-826f-49a3-b737-8527de050559",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [
+      "go"
+    ],
+    "posted": "2026-12-23T23:44:15.640Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$11B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:af15b02b-7d61-4891-b427-c8b72670bf91",
+    "companyId": "company_818bb27153c40e7d0d4f9a1c356df31c",
+    "company": "Saronic Technologies",
+    "companyDomain": "saronic.com",
+    "role": "Product Manager, Enterprise Applications",
+    "applyUrl": "https://www.landed.jobs/jobs/af15b02b-7d61-4891-b427-c8b72670bf91?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Aaf15b02b-7d61-4891-b427-c8b72670bf91",
+    "location": "Austin, TX",
+    "locations": [
+      "Austin, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [
+      "Salesforce"
+    ],
+    "posted": "2026-12-23T20:41:43.024Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$9.3B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:c450012c-e0e0-4b79-9984-f9a319f2f951",
+    "companyId": "company_818bb27153c40e7d0d4f9a1c356df31c",
+    "company": "Saronic Technologies",
+    "companyDomain": "saronic.com",
+    "role": "Product Manager, Quote to Cash",
+    "applyUrl": "https://www.landed.jobs/jobs/c450012c-e0e0-4b79-9984-f9a319f2f951?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Ac450012c-e0e0-4b79-9984-f9a319f2f951",
+    "location": "Austin, TX",
+    "locations": [
+      "Austin, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [
+      "Salesforce",
+      "AI agents",
+      "SQL"
+    ],
+    "posted": "2026-12-23T20:33:17.802Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$9.3B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:f9d167ec-977a-48e2-9983-683b625d8d87",
+    "companyId": "company_3139e4ae9e960ef3f01c63f372765bf7",
+    "company": "Collibra",
+    "companyDomain": "collibra.com",
+    "role": "Director, Product Management, AI",
+    "applyUrl": "https://www.landed.jobs/jobs/f9d167ec-977a-48e2-9983-683b625d8d87?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Af9d167ec-977a-48e2-9983-683b625d8d87",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "product_management",
+    "level": "director",
+    "skills": [
+      "product strategy"
+    ],
+    "posted": "2026-12-23T17:55:29.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Remote 200",
+      "$5.3B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:cb39e101-2445-4724-83ed-19db702ba67b",
+    "companyId": "company_82bcf9f7dd53988a1cd71b62cbafa06f",
+    "company": "ClickHouse",
+    "companyDomain": "clickhouse.com",
+    "role": "Staff Product Manager, Compliance",
+    "applyUrl": "https://www.landed.jobs/jobs/cb39e101-2445-4724-83ed-19db702ba67b?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Acb39e101-2445-4724-83ed-19db702ba67b",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US",
+      "Denver, CO",
+      "Chicago, IL",
+      "Seattle, WA",
+      "Austin, TX",
+      "Phoenix, AZ",
+      "Washington, D.C., DC",
+      "New York City, NY",
+      "Boston, MA",
+      "San Francisco, CA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "product_management",
+    "level": "staff",
+    "skills": [
+      "SOC 2",
+      "PCI DSS"
+    ],
+    "posted": "2026-12-22T21:27:00.603Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$15B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:181e8813-d9ca-4150-b4f2-2b0583c8fcf8",
+    "companyId": "company_b8cfd31bc77c9cf605325778aef61a18",
+    "company": "Xometry",
+    "companyDomain": "xometry.com",
+    "role": "Principal Product Manager, Strategic Partnerships Platform",
+    "applyUrl": "https://www.landed.jobs/jobs/181e8813-d9ca-4150-b4f2-2b0583c8fcf8?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A181e8813-d9ca-4150-b4f2-2b0583c8fcf8",
+    "location": "Waltham, MA +2",
+    "locations": [
+      "Waltham, MA",
+      "North Bethesda, MD",
+      "Boston, MA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "product_management",
+    "level": "principal",
+    "skills": [],
+    "posted": "2026-12-22T21:05:44.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Marketplace 50",
+      "$4.7B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:24bcb94f-3554-4041-b5d5-6d6ee5a86a68",
+    "companyId": "company_b8cfd31bc77c9cf605325778aef61a18",
+    "company": "Xometry",
+    "companyDomain": "xometry.com",
+    "role": "Principal Product Manager, Strategic Partnerships Platform",
+    "applyUrl": "https://www.landed.jobs/jobs/24bcb94f-3554-4041-b5d5-6d6ee5a86a68?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A24bcb94f-3554-4041-b5d5-6d6ee5a86a68",
+    "location": "North Bethesda, MD · Boston, MA",
+    "locations": [
+      "North Bethesda, MD",
+      "Boston, MA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "product_management",
+    "level": "principal",
+    "skills": [],
+    "posted": "2026-12-22T21:05:41.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Marketplace 50",
+      "$4.7B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:b9ea18aa-88d3-4ae8-9a13-1426bd3ef7d8",
+    "companyId": "company_f3ac1dcdf59a10a205d7f6ab1ec41254",
+    "company": "SpaceX",
+    "companyDomain": "spacex.com",
+    "role": "Sr. Product Growth Manager (Starlink)",
+    "applyUrl": "https://www.landed.jobs/jobs/b9ea18aa-88d3-4ae8-9a13-1426bd3ef7d8?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Ab9ea18aa-88d3-4ae8-9a13-1426bd3ef7d8",
+    "location": "Bastrop, TX",
+    "locations": [
+      "Bastrop, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [
+      "go",
+      "SQL"
+    ],
+    "posted": "2026-12-22T20:55:44.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hardware 50",
+      "$1.4T valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:2caf006d-0b37-468f-8d0c-9304fe0c2b64",
+    "companyId": "company_f3ac1dcdf59a10a205d7f6ab1ec41254",
+    "company": "SpaceX",
+    "companyDomain": "spacex.com",
+    "role": "Product Growth Manager (Starlink)",
+    "applyUrl": "https://www.landed.jobs/jobs/2caf006d-0b37-468f-8d0c-9304fe0c2b64?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A2caf006d-0b37-468f-8d0c-9304fe0c2b64",
+    "location": "Bastrop, TX",
+    "locations": [
+      "Bastrop, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [
+      "go",
+      "SQL"
+    ],
+    "posted": "2026-12-22T20:49:11.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hardware 50",
+      "$1.4T valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:3a261b05-487f-44d4-b27d-fb5f887e5bd6",
+    "companyId": "company_07467d1a2512db17fe4e725c197a08ca",
+    "company": "VAST Data",
+    "companyDomain": "vastdata.com",
+    "role": "Senior Manager, Web Strategy & Experience",
+    "applyUrl": "https://www.landed.jobs/jobs/3a261b05-487f-44d4-b27d-fb5f887e5bd6?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A3a261b05-487f-44d4-b27d-fb5f887e5bd6",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "product_management",
+    "level": "principal",
+    "skills": [
+      "Webflow",
+      "Contentful",
+      "Jira"
+    ],
+    "posted": "2026-12-22T20:06:46.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$30B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:15b10777-3f33-4287-a0ff-eb283b3d4c3b",
+    "companyId": "company_b764cc26c94b711e39ab200fbe1ac54f",
+    "company": "Nourish",
+    "companyDomain": "usenourish.com",
+    "role": "Product Lead, Clinical Intelligence",
+    "applyUrl": "https://www.landed.jobs/jobs/15b10777-3f33-4287-a0ff-eb283b3d4c3b?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A15b10777-3f33-4287-a0ff-eb283b3d4c3b",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-22T19:37:35.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp E-Commerce 50",
+      "$1B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:f7b7b44d-fce0-4bd5-a8b0-6dd758bcad32",
+    "companyId": "company_f690060d2199c2b83e6e3eb66be19326",
+    "company": "Instacart",
+    "companyDomain": "instacart.com",
+    "role": "Senior Product Manager - Agentic Commerce",
+    "applyUrl": "https://www.landed.jobs/jobs/f7b7b44d-fce0-4bd5-a8b0-6dd758bcad32?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Af7b7b44d-fce0-4bd5-a8b0-6dd758bcad32",
+    "location": "🌐 Remote (Canada, US)",
+    "locations": [
+      "Canada",
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [
+      "go"
+    ],
+    "posted": "2026-12-22T19:20:49.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "YC S12",
+      "$10.8B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:40645a48-6271-4f8c-abbb-38402ed0c940",
+    "companyId": "company_f690060d2199c2b83e6e3eb66be19326",
+    "company": "Instacart",
+    "companyDomain": "instacart.com",
+    "role": "Senior Product Manager - Agentic Commerce",
+    "applyUrl": "https://www.landed.jobs/jobs/40645a48-6271-4f8c-abbb-38402ed0c940?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A40645a48-6271-4f8c-abbb-38402ed0c940",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [
+      "go"
+    ],
+    "posted": "2026-12-22T19:20:47.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "YC S12",
+      "$10.8B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:ddb32138-fb44-4989-97df-738314d603d6",
+    "companyId": "company_ac06729de80abd9101cbd828a666728f",
+    "company": "Drata",
+    "companyDomain": "drata.com",
+    "role": "Senior Product Manager",
+    "applyUrl": "https://www.landed.jobs/jobs/ddb32138-fb44-4989-97df-738314d603d6?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Addb32138-fb44-4989-97df-738314d603d6",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-22T19:18:43.284Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "$2B valuation",
+      "Series C"
+    ]
+  },
+  {
+    "dedupeKey": "job:35bd051c-a0a2-4052-b7a6-f5c65e659974",
+    "companyId": "company_bb438e1309fd5686c78f3282ad4de532",
+    "company": "OpenAI",
+    "companyDomain": "openai.com",
+    "role": "Research Program Manager & Partnerships, RL Capabilities",
+    "applyUrl": "https://www.landed.jobs/jobs/35bd051c-a0a2-4052-b7a6-f5c65e659974?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A35bd051c-a0a2-4052-b7a6-f5c65e659974",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "product_management",
+    "level": "",
+    "skills": [],
+    "posted": "2026-12-22T17:33:05.982Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$852B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:fb05368d-3b62-4512-b1fb-44a3201b3c6d",
+    "companyId": "company_94331af4b4c9f156400dd00933f4ad34",
+    "company": "CoreWeave",
+    "companyDomain": "coreweave.com",
+    "role": "Staff Product Manager - Data Center Hardware Platforms",
+    "applyUrl": "https://www.landed.jobs/jobs/fb05368d-3b62-4512-b1fb-44a3201b3c6d?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Afb05368d-3b62-4512-b1fb-44a3201b3c6d",
+    "location": "Sunnyvale, CA",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "staff",
+    "skills": [],
+    "posted": "2026-12-22T15:40:34.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$39.2B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:bda22c5d-e0cd-49c5-851b-5656d1789731",
+    "companyId": "company_9f62e15b04dbf6e6b51ff32857c48294",
+    "company": "Lila Sciences",
+    "companyDomain": "lila.ai",
+    "role": "Associate Director, Physical Science Product, Domain AI",
+    "applyUrl": "https://www.landed.jobs/jobs/bda22c5d-e0cd-49c5-851b-5656d1789731?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Abda22c5d-e0cd-49c5-851b-5656d1789731",
+    "location": "Cambridge, MA",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "director",
+    "skills": [
+      "product strategy"
+    ],
+    "posted": "2026-12-22T14:58:25.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$1.3B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:7bf9416b-120c-49a7-89a6-3f44118211cf",
+    "companyId": "company_176d0805b9ffa8beff1b5e4e79574650",
+    "company": "Rox",
+    "companyDomain": "rox.com",
+    "role": "Product Manager",
+    "applyUrl": "https://www.landed.jobs/jobs/7bf9416b-120c-49a7-89a6-3f44118211cf?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A7bf9416b-120c-49a7-89a6-3f44118211cf",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "",
+    "skills": [
+      "Salesforce",
+      "HubSpot",
+      "go",
+      "Snowflake"
+    ],
+    "posted": "2026-12-22T04:49:18.637Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$1.2B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:fbdd3e03-1b8a-441d-8781-72630173e43a",
+    "companyId": "company_aac3183e909e96278f5b3f0888aaabcc",
+    "company": "Odyssey",
+    "companyDomain": "odyssey.ml",
+    "role": "Director of Product, Enterprise & New Products",
+    "applyUrl": "https://www.landed.jobs/jobs/fbdd3e03-1b8a-441d-8781-72630173e43a?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Afbdd3e03-1b8a-441d-8781-72630173e43a",
+    "location": "Palo Alto, CA",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "director",
+    "skills": [],
+    "posted": "2026-12-22T00:56:19.584Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$1.4B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:ef9577cb-8783-48f5-89c0-c4a8534ff7ed",
+    "companyId": "company_aac3183e909e96278f5b3f0888aaabcc",
+    "company": "Odyssey",
+    "companyDomain": "odyssey.ml",
+    "role": "Staff Product Manager, Physical AI (Robotics & Autonomy)",
+    "applyUrl": "https://www.landed.jobs/jobs/ef9577cb-8783-48f5-89c0-c4a8534ff7ed?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Aef9577cb-8783-48f5-89c0-c4a8534ff7ed",
+    "location": "Palo Alto, CA",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "product_management",
+    "level": "staff",
+    "skills": [],
+    "posted": "2026-12-22T00:50:46.769Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$1.4B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:ddfc2ab4-c20a-4acf-9fa9-2993dbe1ebd3",
+    "companyId": "company_496a9a7de0a1eb537f6db5d919ea81a0",
+    "company": "Intel",
+    "companyDomain": "intel.com",
+    "role": "Edge Agentic AI and Models Product Manager",
+    "applyUrl": "https://www.landed.jobs/jobs/ddfc2ab4-c20a-4acf-9fa9-2993dbe1ebd3?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Addfc2ab4-c20a-4acf-9fa9-2993dbe1ebd3",
+    "location": "Santa Clara, CA +2",
+    "locations": [
+      "Santa Clara, CA",
+      "Phoenix, AZ",
+      "Hillsboro, OR"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "product_management",
+    "level": "staff",
+    "skills": [
+      "Product Strategy"
+    ],
+    "posted": "2026-12-22T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$455B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:fafae0e1-a137-42b8-b7a2-b8412ddcf840",
+    "companyId": "company_626697f0f66c3e98fc4f2d16874d9c9d",
+    "company": "Tempus Labs",
+    "companyDomain": "tempus.com",
+    "role": "Senior GenAI Product Builder",
+    "applyUrl": "https://www.landed.jobs/jobs/fafae0e1-a137-42b8-b7a2-b8412ddcf840?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Afafae0e1-a137-42b8-b7a2-b8412ddcf840",
+    "location": "Chicago, IL · New York City, NY",
+    "locations": [
+      "Chicago, IL",
+      "New York City, NY"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [
+      "LLM",
+      "Python",
+      "JavaScript",
+      "observability",
+      "A/B testing",
+      "prompt engineering"
+    ],
+    "posted": "2026-12-22T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp HealthTech 50",
+      "$7.9B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:9b59d674-133e-42e9-abaf-ea155773d291",
+    "companyId": "company_cf2799c784ad33ec72fc0f94655b0a00",
+    "company": "Elastic",
+    "companyDomain": "elastic.co",
+    "role": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+    "applyUrl": "https://www.landed.jobs/jobs/9b59d674-133e-42e9-abaf-ea155773d291?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A9b59d674-133e-42e9-abaf-ea155773d291",
+    "location": "UK · US",
+    "locations": [
+      "UK",
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [
+      "observability",
+      "BigQuery",
+      "Salesforce",
+      "go",
+      "Elasticsearch",
+      "Tableau",
+      "Looker"
+    ],
+    "posted": "2026-12-21T22:08:52.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Open Source 50",
+      "$6.8B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:9dfb66f2-4519-4dcf-97fe-549a94f0aecd",
+    "companyId": "company_cf2799c784ad33ec72fc0f94655b0a00",
+    "company": "Elastic",
+    "companyDomain": "elastic.co",
+    "role": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+    "applyUrl": "https://www.landed.jobs/jobs/9dfb66f2-4519-4dcf-97fe-549a94f0aecd?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A9dfb66f2-4519-4dcf-97fe-549a94f0aecd",
+    "location": "Israel · US",
+    "locations": [
+      "Israel",
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [
+      "observability",
+      "BigQuery",
+      "Salesforce",
+      "go",
+      "Elasticsearch",
+      "Tableau",
+      "Looker"
+    ],
+    "posted": "2026-12-21T22:08:50.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Open Source 50",
+      "$6.8B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:9b14f48a-07db-46fa-bf4e-9bd3ff3dd175",
+    "companyId": "company_cf2799c784ad33ec72fc0f94655b0a00",
+    "company": "Elastic",
+    "companyDomain": "elastic.co",
+    "role": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+    "applyUrl": "https://www.landed.jobs/jobs/9b14f48a-07db-46fa-bf4e-9bd3ff3dd175?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A9b14f48a-07db-46fa-bf4e-9bd3ff3dd175",
+    "location": "Portugal · US",
+    "locations": [
+      "Portugal",
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [
+      "BigQuery",
+      "Salesforce",
+      "go",
+      "Elasticsearch",
+      "Tableau",
+      "Looker"
+    ],
+    "posted": "2026-12-21T22:08:48.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Open Source 50",
+      "$6.8B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:b4b7232b-7819-42b2-a447-c133d8727338",
+    "companyId": "company_cf2799c784ad33ec72fc0f94655b0a00",
+    "company": "Elastic",
+    "companyDomain": "elastic.co",
+    "role": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+    "applyUrl": "https://www.landed.jobs/jobs/b4b7232b-7819-42b2-a447-c133d8727338?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Ab4b7232b-7819-42b2-a447-c133d8727338",
+    "location": "Poland · US",
+    "locations": [
+      "Poland",
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [
+      "BigQuery",
+      "Salesforce",
+      "go",
+      "Elasticsearch",
+      "Tableau",
+      "Looker"
+    ],
+    "posted": "2026-12-21T22:08:46.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Open Source 50",
+      "$6.8B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:92ca3ca8-41e5-41e9-800e-51dbaa534d21",
+    "companyId": "company_cf2799c784ad33ec72fc0f94655b0a00",
+    "company": "Elastic",
+    "companyDomain": "elastic.co",
+    "role": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+    "applyUrl": "https://www.landed.jobs/jobs/92ca3ca8-41e5-41e9-800e-51dbaa534d21?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A92ca3ca8-41e5-41e9-800e-51dbaa534d21",
+    "location": "Switzerland · US",
+    "locations": [
+      "Switzerland",
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [
+      "observability",
+      "BigQuery",
+      "Salesforce",
+      "go",
+      "Elasticsearch",
+      "Tableau",
+      "Looker"
+    ],
+    "posted": "2026-12-21T22:08:44.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Open Source 50",
+      "$6.8B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:227ba8b9-25e0-4ed6-81af-0bc907a81dd3",
+    "companyId": "company_8c529411bc82bdba1703ca5df2acec3c",
+    "company": "Intuitive",
+    "companyDomain": "intuitive.com",
+    "role": "Staff Product Portfolio Manager",
+    "applyUrl": "https://www.landed.jobs/jobs/227ba8b9-25e0-4ed6-81af-0bc907a81dd3?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A227ba8b9-25e0-4ed6-81af-0bc907a81dd3",
+    "location": "Sunnyvale, CA",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "staff",
+    "skills": [],
+    "posted": "2026-12-21T20:12:47.763Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$13.7B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:02e19f51-5a65-49af-b7ed-cfdeede09afa",
+    "companyId": "company_8c529411bc82bdba1703ca5df2acec3c",
+    "company": "Intuitive",
+    "companyDomain": "intuitive.com",
+    "role": "Product Owner Customer Service Business Systems",
+    "applyUrl": "https://www.landed.jobs/jobs/02e19f51-5a65-49af-b7ed-cfdeede09afa?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A02e19f51-5a65-49af-b7ed-cfdeede09afa",
+    "location": "Sunnyvale, CA",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "mid",
+    "skills": [
+      "product strategy",
+      "Salesforce"
+    ],
+    "posted": "2026-12-21T19:48:23.085Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$13.7B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:917e191d-f92a-4f62-a371-c9db6ecb0b61",
     "companyId": "company_f690060d2199c2b83e6e3eb66be19326",
     "company": "Instacart",
@@ -48,6 +820,78 @@
     "companyBadges": [
       "YC S12",
       "$10.8B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:8acb9ac1-7c7d-45b5-b377-a9e028793cb5",
+    "companyId": "company_38031ba56c2d72656dd9501b20d99d91",
+    "company": "Block",
+    "companyDomain": "block.xyz",
+    "role": "Data Product Manager",
+    "applyUrl": "https://www.landed.jobs/jobs/8acb9ac1-7c7d-45b5-b377-a9e028793cb5?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A8acb9ac1-7c7d-45b5-b377-a9e028793cb5",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Oakland, CA",
+      "Oakland City, IN"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "product_management",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-12-21T16:04:04.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp E-Commerce 50",
+      "$48.4B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:4feb075c-0f73-419d-bf42-8c70fa4d6bb2",
+    "companyId": "company_20a83b42cd540c2fcdee61e4f14793ed",
+    "company": "GitLab",
+    "companyDomain": "gitlab.com",
+    "role": "Staff Product Manager, Secrets Manager",
+    "applyUrl": "https://www.landed.jobs/jobs/4feb075c-0f73-419d-bf42-8c70fa4d6bb2?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A4feb075c-0f73-419d-bf42-8c70fa4d6bb2",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "product_management",
+    "level": "staff",
+    "skills": [
+      "go"
+    ],
+    "posted": "2026-12-21T15:26:33.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Remote 200",
+      "$5.8B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:810fb821-baae-406b-abd8-fa7def5a697e",
+    "companyId": "company_d44331c910ed5795dcf0803f1f8c018d",
+    "company": "Claroty",
+    "companyDomain": "claroty.com",
+    "role": "Senior Product Manager, Healthcare",
+    "applyUrl": "https://www.landed.jobs/jobs/810fb821-baae-406b-abd8-fa7def5a697e?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A810fb821-baae-406b-abd8-fa7def5a697e",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-21T14:58:37.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Security 50",
+      "$3B valuation"
     ]
   },
   {
@@ -103,12 +947,37 @@
     ]
   },
   {
-    "dedupeKey": "job:810fb821-baae-406b-abd8-fa7def5a697e",
-    "companyId": "company_d44331c910ed5795dcf0803f1f8c018d",
-    "company": "Claroty",
-    "companyDomain": "claroty.com",
-    "role": "Senior Product Manager, Healthcare",
-    "applyUrl": "https://www.landed.jobs/jobs/810fb821-baae-406b-abd8-fa7def5a697e?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A810fb821-baae-406b-abd8-fa7def5a697e",
+    "dedupeKey": "job:a6d9ba1b-a1c3-4074-b6d8-f5ab059f4c4b",
+    "companyId": "company_ab6dbf28b31577a984afd46b4edc3065",
+    "company": "Qualcomm",
+    "companyDomain": "qualcomm.com",
+    "role": "Director, Product Management - Camera & Machine Vision",
+    "applyUrl": "https://www.landed.jobs/jobs/a6d9ba1b-a1c3-4074-b6d8-f5ab059f4c4b?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Aa6d9ba1b-a1c3-4074-b6d8-f5ab059f4c4b",
+    "location": "San Diego, CA",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "director",
+    "skills": [
+      "computer vision"
+    ],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$155B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:b454a3de-9364-4612-a664-604e3450c2de",
+    "companyId": "company_a8ba89e0fdb5a6e1ac1ee6ccce7cb058",
+    "company": "CrowdStrike",
+    "companyDomain": "crowdstrike.com",
+    "role": "Digital Product Manager - Site UX (Remote)",
+    "applyUrl": "https://www.landed.jobs/jobs/b454a3de-9364-4612-a664-604e3450c2de?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Ab454a3de-9364-4612-a664-604e3450c2de",
     "location": "🌐 Remote (US)",
     "locations": [
       "US"
@@ -117,12 +986,40 @@
     "region": "remote",
     "family": "product_management",
     "level": "senior",
-    "skills": [],
-    "posted": "2026-12-20T06:46:13.000Z",
+    "skills": [
+      "SEO",
+      "Figma"
+    ],
+    "posted": "2026-12-21T00:00:00.000Z",
     "companyTier": "A",
     "companyBadges": [
-      "TrueUp Security 50",
-      "$3B valuation"
+      "TrueUp Cloud Infra 50",
+      "$194B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:dc8a002d-7b6e-481e-a752-b8b6252473aa",
+    "companyId": "company_a8ba89e0fdb5a6e1ac1ee6ccce7cb058",
+    "company": "CrowdStrike",
+    "companyDomain": "crowdstrike.com",
+    "role": "Vice President, Product Management – Agentic SOC",
+    "applyUrl": "https://www.landed.jobs/jobs/dc8a002d-7b6e-481e-a752-b8b6252473aa?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Adc8a002d-7b6e-481e-a752-b8b6252473aa",
+    "location": "Sunnyvale, CA",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "vp",
+    "skills": [
+      "AI agents"
+    ],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Cloud Infra 50",
+      "$194B valuation"
     ]
   },
   {
@@ -419,31 +1316,6 @@
     "companyBadges": [
       "YC S09",
       "$159B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:2db200d7-97a1-4c34-ad75-5bb5f92cbe45",
-    "companyId": "company_53193994ec9a9c6bb5c9f850d56b4cc5",
-    "company": "Airbnb",
-    "companyDomain": "airbnb.com",
-    "role": "Lead Platform Manager, Airbnb.org",
-    "applyUrl": "https://www.landed.jobs/jobs/2db200d7-97a1-4c34-ad75-5bb5f92cbe45?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A2db200d7-97a1-4c34-ad75-5bb5f92cbe45",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [
-      "product strategy"
-    ],
-    "posted": "2026-12-18T18:18:47.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Marketplace 50",
-      "$89.9B valuation"
     ]
   },
   {
@@ -812,29 +1684,6 @@
     ]
   },
   {
-    "dedupeKey": "job:04e96364-eb74-496d-99aa-3e30515abd5d",
-    "companyId": "company_8c529411bc82bdba1703ca5df2acec3c",
-    "company": "Intuitive",
-    "companyDomain": "intuitive.com",
-    "role": "Sr. Clinical Development Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/04e96364-eb74-496d-99aa-3e30515abd5d?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A04e96364-eb74-496d-99aa-3e30515abd5d",
-    "location": "Sunnyvale, CA",
-    "locations": [
-      "Sunnyvale, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-17T22:55:56.649Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$13.7B valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:0aedd51f-d135-4f32-8bed-35676bdb7fa5",
     "companyId": "company_90ce957778d13b453b7416c943e1720b",
     "company": "Reddit, Inc.",
@@ -880,31 +1729,6 @@
       "SQL"
     ],
     "posted": "2026-12-17T20:18:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "YC S12",
-      "$10.8B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:6a51abce-3d76-4732-b311-e7e70c0fcc97",
-    "companyId": "company_f690060d2199c2b83e6e3eb66be19326",
-    "company": "Instacart",
-    "companyDomain": "instacart.com",
-    "role": "Senior Product Manager - Order Quality",
-    "applyUrl": "https://www.landed.jobs/jobs/6a51abce-3d76-4732-b311-e7e70c0fcc97?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A6a51abce-3d76-4732-b311-e7e70c0fcc97",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [
-      "SQL"
-    ],
-    "posted": "2026-12-17T20:17:58.000Z",
     "companyTier": "A",
     "companyBadges": [
       "YC S12",
@@ -1112,33 +1936,6 @@
     "companyBadges": [
       "TrueUp Remote 200",
       "$33.1B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:3a261b05-487f-44d4-b27d-fb5f887e5bd6",
-    "companyId": "company_07467d1a2512db17fe4e725c197a08ca",
-    "company": "VAST Data",
-    "companyDomain": "vastdata.com",
-    "role": "Senior Manager, Web Strategy & Experience",
-    "applyUrl": "https://www.landed.jobs/jobs/3a261b05-487f-44d4-b27d-fb5f887e5bd6?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A3a261b05-487f-44d4-b27d-fb5f887e5bd6",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "product_management",
-    "level": "principal",
-    "skills": [
-      "Webflow",
-      "Contentful",
-      "Jira"
-    ],
-    "posted": "2026-12-17T14:36:50.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$30B valuation"
     ]
   },
   {
@@ -1934,32 +2731,6 @@
     ]
   },
   {
-    "dedupeKey": "job:ae5a7bb8-8d03-4b6a-a7d2-f51f81b8c02b",
-    "companyId": "company_f690060d2199c2b83e6e3eb66be19326",
-    "company": "Instacart",
-    "companyDomain": "instacart.com",
-    "role": "Senior Product Manager - Persistent Agents, Platform",
-    "applyUrl": "https://www.landed.jobs/jobs/ae5a7bb8-8d03-4b6a-a7d2-f51f81b8c02b?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Aae5a7bb8-8d03-4b6a-a7d2-f51f81b8c02b",
-    "location": "🌐 Remote (Canada, US)",
-    "locations": [
-      "Canada",
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [
-      "LLM"
-    ],
-    "posted": "2026-12-15T20:58:56.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "YC S12",
-      "$10.8B valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:6f98261e-867d-413e-89ca-fc34400c0ed3",
     "companyId": "company_85223ad3091ff191fc392b96afccd0d7",
     "company": "Hadrian",
@@ -2268,6 +3039,33 @@
     ]
   },
   {
+    "dedupeKey": "job:344337b6-362c-4b12-844a-82c9c4a23275",
+    "companyId": "company_1411e994b70efbb47875c9e3174a2954",
+    "company": "NVIDIA",
+    "companyDomain": "nvidia.com",
+    "role": "Go-to-Market Product Manager",
+    "applyUrl": "https://www.landed.jobs/jobs/344337b6-362c-4b12-844a-82c9c4a23275?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A344337b6-362c-4b12-844a-82c9c4a23275",
+    "location": "Santa Clara, CA",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [
+      "hardware product development",
+      "influencing decisions",
+      "leading teams in a matrix environment"
+    ],
+    "posted": "2026-12-15T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$4.9T valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:3ccbbe47-138d-49a2-8587-39374f6ccbaf",
     "companyId": "company_1411e994b70efbb47875c9e3174a2954",
     "company": "NVIDIA",
@@ -2344,352 +3142,239 @@
     ]
   },
   {
-    "dedupeKey": "job:a6d9ba1b-a1c3-4074-b6d8-f5ab059f4c4b",
-    "companyId": "company_ab6dbf28b31577a984afd46b4edc3065",
-    "company": "Qualcomm",
-    "companyDomain": "qualcomm.com",
-    "role": "Director, Product Management - Camera & Machine Vision",
-    "applyUrl": "https://www.landed.jobs/jobs/a6d9ba1b-a1c3-4074-b6d8-f5ab059f4c4b?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Aa6d9ba1b-a1c3-4074-b6d8-f5ab059f4c4b",
-    "location": "San Diego, CA",
+    "dedupeKey": "job:dc3935cd-c3f0-4c15-8046-151b64910411",
+    "companyId": "company_5e9f00a6b5ae1f61a583a46284a23b72",
+    "company": "QuEra Computing",
+    "companyDomain": "quera.com",
+    "role": "Technical Product Manager - QPU Platform",
+    "applyUrl": "https://www.landed.jobs/jobs/dc3935cd-c3f0-4c15-8046-151b64910411?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Adc3935cd-c3f0-4c15-8046-151b64910411",
+    "location": "Boston, MA",
     "locations": [
-      "San Diego, CA"
+      "Boston, MA"
     ],
     "remote": "",
     "region": "us",
     "family": "product_management",
-    "level": "director",
-    "skills": [
-      "computer vision"
-    ],
-    "posted": "2026-12-15T00:00:00.000Z",
-    "companyTier": "A",
+    "level": "",
+    "skills": [],
+    "posted": "2026-12-23T14:48:32.000Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Power 50",
-      "$155B valuation"
+      "$1B valuation",
+      "Series B"
     ]
   },
   {
-    "dedupeKey": "job:bb8aba64-2c24-42e9-9119-27a77a219e5c",
-    "companyId": "company_8c529411bc82bdba1703ca5df2acec3c",
-    "company": "Intuitive",
-    "companyDomain": "intuitive.com",
-    "role": "Sr Analyst Customer Service Business Systems",
-    "applyUrl": "https://www.landed.jobs/jobs/bb8aba64-2c24-42e9-9119-27a77a219e5c?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Abb8aba64-2c24-42e9-9119-27a77a219e5c",
-    "location": "Sunnyvale, CA",
+    "dedupeKey": "job:6e6d3547-5d21-4daf-a73d-5552b438e8da",
+    "companyId": "company_5e9f00a6b5ae1f61a583a46284a23b72",
+    "company": "QuEra Computing",
+    "companyDomain": "quera.com",
+    "role": "Sr Technical Product Manager - QPU Platform",
+    "applyUrl": "https://www.landed.jobs/jobs/6e6d3547-5d21-4daf-a73d-5552b438e8da?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A6e6d3547-5d21-4daf-a73d-5552b438e8da",
+    "location": "Boston, MA",
     "locations": [
-      "Sunnyvale, CA"
+      "Boston, MA"
     ],
     "remote": "",
     "region": "us",
     "family": "product_management",
     "level": "senior",
-    "skills": [
-      "product strategy",
-      "Salesforce"
-    ],
-    "posted": "2026-12-14T21:28:03.150Z",
-    "companyTier": "A",
+    "skills": [],
+    "posted": "2026-12-23T14:31:12.000Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Power 50",
-      "$13.7B valuation"
+      "$1B valuation",
+      "Series B"
     ]
   },
   {
-    "dedupeKey": "job:e9cd5049-08af-4bca-9262-8e9d5bf61125",
-    "companyId": "company_f9ba2fb791e80b4c4dbe7c06f844338b",
-    "company": "Superhuman",
-    "companyDomain": "superhuman.com",
-    "role": "Senior Product Manager, Go",
-    "applyUrl": "https://www.landed.jobs/jobs/e9cd5049-08af-4bca-9262-8e9d5bf61125?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Ae9cd5049-08af-4bca-9262-8e9d5bf61125",
+    "dedupeKey": "job:e4cf6c35-3446-4b12-a42f-43967fee2cb3",
+    "companyId": "company_4e3c4ab81d1eec416ce38e52ff3ef54d",
+    "company": "Wispr Flow",
+    "companyDomain": "wisprflow.ai",
+    "role": "Product Lead - Core Product",
+    "applyUrl": "https://www.landed.jobs/jobs/e4cf6c35-3446-4b12-a42f-43967fee2cb3?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Ae4cf6c35-3446-4b12-a42f-43967fee2cb3",
     "location": "San Francisco, CA",
     "locations": [
       "San Francisco, CA"
     ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [
-      "chat",
-      "orchestration",
-      "memory",
-      "agents",
-      "connectors",
-      "file handling",
-      "background work",
-      "cross-device experiences",
-      "AI",
-      "platform capabilities",
-      "architecture",
-      "APIs"
-    ],
-    "posted": "2026-12-14T18:44:52.786Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Remote 200",
-      "$13B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:f78cf543-fe4a-4f0d-8cd9-e60694754a36",
-    "companyId": "company_836ffd48c7b0e62aeefda44a2ffcbb1c",
-    "company": "Anduril Industries",
-    "companyDomain": "anduril.com",
-    "role": "Senior Technical Product Manager, Network & Infrastructure",
-    "applyUrl": "https://www.landed.jobs/jobs/f78cf543-fe4a-4f0d-8cd9-e60694754a36?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Af78cf543-fe4a-4f0d-8cd9-e60694754a36",
-    "location": "Washington, D.C., DC",
-    "locations": [
-      "Washington, D.C., DC"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [
-      "distributed systems",
-      "Kubernetes"
-    ],
-    "posted": "2026-12-14T17:52:09.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$61B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:89d02b91-361e-4045-b4dc-859038b803a0",
-    "companyId": "company_2a0d876abcc98586feeb61e45e55013e",
-    "company": "Eight Sleep",
-    "companyDomain": "eightsleep.com",
-    "role": "Senior Product Manager",
-    "applyUrl": "https://www.landed.jobs/jobs/89d02b91-361e-4045-b4dc-859038b803a0?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A89d02b91-361e-4045-b4dc-859038b803a0",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
     "remote": "",
     "region": "us",
     "family": "product_management",
     "level": "senior",
     "skills": [],
-    "posted": "2026-12-14T16:21:22.532Z",
-    "companyTier": "A",
+    "posted": "2026-12-23T00:48:35.163Z",
+    "companyTier": "B",
     "companyBadges": [
-      "YC S15",
-      "$1.5B valuation"
+      "$700M valuation",
+      "Series A"
     ]
   },
   {
-    "dedupeKey": "job:085776b8-bf51-4962-8232-68dacd8afdec",
-    "companyId": "company_221c41f34f39ae924362c24ae50580ae",
-    "company": "Legora",
-    "companyDomain": "legora.com",
-    "role": "Senior Product Manager, In-House Product",
-    "applyUrl": "https://www.landed.jobs/jobs/085776b8-bf51-4962-8232-68dacd8afdec?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A085776b8-bf51-4962-8232-68dacd8afdec",
-    "location": "New York City, NY",
+    "dedupeKey": "job:2f830fd9-569c-4d96-a723-23de8f0fa57e",
+    "companyId": "company_4bafd6112b6dd866fe7ab931ec80e743",
+    "company": "SS&C",
+    "companyDomain": "ssctech.com",
+    "role": "Product Manager, Dashboard & Reporting",
+    "applyUrl": "https://www.landed.jobs/jobs/2f830fd9-569c-4d96-a723-23de8f0fa57e?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A2f830fd9-569c-4d96-a723-23de8f0fa57e",
+    "location": "Florida, FL",
     "locations": [
-      "New York City, NY"
+      "Florida, FL"
     ],
-    "remote": "",
+    "remote": "hybrid",
     "region": "us",
     "family": "product_management",
-    "level": "senior",
-    "skills": [
-      "go"
-    ],
-    "posted": "2026-12-14T15:41:01.477Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "YC W24",
-      "$5.5B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:2e0ef087-430d-4577-92f5-32a244abfb92",
-    "companyId": "company_ab6dbf28b31577a984afd46b4edc3065",
-    "company": "Qualcomm",
-    "companyDomain": "qualcomm.com",
-    "role": "Senior Product Manager, Networking CPU Platforms",
-    "applyUrl": "https://www.landed.jobs/jobs/2e0ef087-430d-4577-92f5-32a244abfb92?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A2e0ef087-430d-4577-92f5-32a244abfb92",
-    "location": "San Diego, CA",
-    "locations": [
-      "San Diego, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "senior",
+    "level": "",
     "skills": [],
-    "posted": "2026-12-14T00:00:00.000Z",
-    "companyTier": "A",
+    "posted": "2026-12-23T00:00:00.000Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Power 50",
-      "$155B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:3355273f-383b-4666-af84-8be4c2b2d09f",
-    "companyId": "company_7cce6156243b1cbd4d14bc2f2a0c8d49",
-    "company": "Palo Alto Networks",
-    "companyDomain": "paloaltonetworks.com",
-    "role": "Senior Product Manager (Cloud Networking- Quantum Safe Security)",
-    "applyUrl": "https://www.landed.jobs/jobs/3355273f-383b-4666-af84-8be4c2b2d09f?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A3355273f-383b-4666-af84-8be4c2b2d09f",
-    "location": "California, CA",
-    "locations": [
-      "California, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [
-      "IaC",
-      "CI/CD"
-    ],
-    "posted": "2026-12-14T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$270B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:4c4922c4-f335-4995-b80b-e0096f37e70a",
-    "companyId": "company_6268792d1010ee198befb473acab3907",
-    "company": "Salesforce",
-    "companyDomain": "salesforce.com",
-    "role": "Director, Product Management - Hunter",
-    "applyUrl": "https://www.landed.jobs/jobs/4c4922c4-f335-4995-b80b-e0096f37e70a?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A4c4922c4-f335-4995-b80b-e0096f37e70a",
-    "location": "San Francisco, CA +3",
-    "locations": [
-      "San Francisco, CA",
-      "New York City, NY",
-      "Seattle, WA",
-      "Bellevue, WA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "director",
-    "skills": [
-      "go",
-      "Salesforce",
-      "AI agents"
-    ],
-    "posted": "2026-12-14T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$151B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:581b192b-94ea-4a2e-bb4e-da17dda6a953",
-    "companyId": "company_5ab4e4bbe23c99e7958a1ccec399857e",
-    "company": "Stord",
-    "companyDomain": "stord.com",
-    "role": "Head of Product, Delivery Experience",
-    "applyUrl": "https://www.landed.jobs/jobs/581b192b-94ea-4a2e-bb4e-da17dda6a953?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A581b192b-94ea-4a2e-bb4e-da17dda6a953",
-    "location": "Gabon · US",
-    "locations": [
-      "Gabon",
-      "US"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "director",
-    "skills": [
-      "Salesforce"
-    ],
-    "posted": "2026-12-14T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp E-Commerce 50",
-      "$3B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:7975f645-ef89-411c-974c-6f6191c3256a",
-    "companyId": "company_adf934c7126cde9a756695d296f8bbec",
-    "company": "eBay",
-    "companyDomain": "ebay.com",
-    "role": "Sr. Technical Product Manager",
-    "applyUrl": "https://www.landed.jobs/jobs/7975f645-ef89-411c-974c-6f6191c3256a?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A7975f645-ef89-411c-974c-6f6191c3256a",
-    "location": "Austin, TX",
-    "locations": [
-      "Austin, TX"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [
-      "product strategy"
-    ],
-    "posted": "2026-12-14T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$50.6B valuation",
+      "$18.1B valuation",
       "Public"
     ]
   },
   {
-    "dedupeKey": "job:85c1302c-1e60-49d4-8639-daa848c470e7",
-    "companyId": "company_bea34bc9d29d0ab7935c486e89f3e7bf",
-    "company": "Zillow",
-    "companyDomain": "zillow.com",
-    "role": "Senior Product Manager",
-    "applyUrl": "https://www.landed.jobs/jobs/85c1302c-1e60-49d4-8639-daa848c470e7?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A85c1302c-1e60-49d4-8639-daa848c470e7",
+    "dedupeKey": "job:46dfd046-13c8-4ba0-bc10-5bfd12a9e6b8",
+    "companyId": "company_4bafd6112b6dd866fe7ab931ec80e743",
+    "company": "SS&C",
+    "companyDomain": "ssctech.com",
+    "role": "Product Manager, Digital Experience & UX",
+    "applyUrl": "https://www.landed.jobs/jobs/46dfd046-13c8-4ba0-bc10-5bfd12a9e6b8?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A46dfd046-13c8-4ba0-bc10-5bfd12a9e6b8",
+    "location": "Florida, FL",
+    "locations": [
+      "Florida, FL"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "product_management",
+    "level": "",
+    "skills": [
+      "product strategy"
+    ],
+    "posted": "2026-12-23T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$18.1B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:625cd332-f153-4267-8f41-d48d66395665",
+    "companyId": "company_4bafd6112b6dd866fe7ab931ec80e743",
+    "company": "SS&C",
+    "companyDomain": "ssctech.com",
+    "role": "Product Owner, Pharmacy Post Claim Communications",
+    "applyUrl": "https://www.landed.jobs/jobs/625cd332-f153-4267-8f41-d48d66395665?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A625cd332-f153-4267-8f41-d48d66395665",
     "location": "🌐 Remote (US)",
     "locations": [
-      "US"
+      "Florida, FL",
+      "California, CA",
+      "New York City, NY",
+      "Minnesota, MN",
+      "New Jersey, NJ",
+      "Texas, TX"
     ],
     "remote": "remote",
     "region": "remote",
+    "family": "product_management",
+    "level": "mid",
+    "skills": [
+      "go"
+    ],
+    "posted": "2026-12-23T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$18.1B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:877d6a65-108b-4dbf-971b-6dc28177eed9",
+    "companyId": "company_4bafd6112b6dd866fe7ab931ec80e743",
+    "company": "SS&C",
+    "companyDomain": "ssctech.com",
+    "role": "Product Owner, Pharmacy Financial Solutions",
+    "applyUrl": "https://www.landed.jobs/jobs/877d6a65-108b-4dbf-971b-6dc28177eed9?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A877d6a65-108b-4dbf-971b-6dc28177eed9",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Florida, FL",
+      "California, CA",
+      "New York City, NY",
+      "Minnesota, MN",
+      "New Jersey, NJ",
+      "Texas, TX"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "product_management",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-12-23T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$18.1B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:8daa1e39-91a2-42e7-abb5-b76ecd2f3ce1",
+    "companyId": "company_4bafd6112b6dd866fe7ab931ec80e743",
+    "company": "SS&C",
+    "companyDomain": "ssctech.com",
+    "role": "Product Owner, Pharmacy API Services",
+    "applyUrl": "https://www.landed.jobs/jobs/8daa1e39-91a2-42e7-abb5-b76ecd2f3ce1?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A8daa1e39-91a2-42e7-abb5-b76ecd2f3ce1",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Florida, FL",
+      "California, CA",
+      "New York City, NY",
+      "Minnesota, MN",
+      "New Jersey, NJ",
+      "Texas, TX"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "product_management",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-12-23T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$18.1B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:61f03229-4b68-4853-b8f7-710410f5eaab",
+    "companyId": "company_a49f5fecbfe68fccca83d08decc022d9",
+    "company": "Traba",
+    "companyDomain": "traba.work",
+    "role": "Senior Product Manager (Marketplace)",
+    "applyUrl": "https://www.landed.jobs/jobs/61f03229-4b68-4853-b8f7-710410f5eaab?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A61f03229-4b68-4853-b8f7-710410f5eaab",
+    "location": "New York City, NY · San Francisco, CA",
+    "locations": [
+      "New York City, NY",
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
     "family": "product_management",
     "level": "senior",
     "skills": [],
-    "posted": "2026-12-14T00:00:00.000Z",
-    "companyTier": "A",
+    "posted": "2026-12-22T23:01:47.339Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Remote 200",
-      "$7.8B valuation"
+      "$120M valuation",
+      "Series A"
     ]
   },
   {
-    "dedupeKey": "job:e1997193-6ef6-4d78-9524-dabe647195a1",
-    "companyId": "company_2dc7988b0814f5017d94bcb52004e7d7",
-    "company": "Slate Auto",
-    "companyDomain": "slate.auto",
-    "role": "Principal Product Manager, Customer Success",
-    "applyUrl": "https://www.landed.jobs/jobs/e1997193-6ef6-4d78-9524-dabe647195a1?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Ae1997193-6ef6-4d78-9524-dabe647195a1",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Wa, Ghana"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [
-      "go",
-      "Salesforce"
-    ],
-    "posted": "2026-12-14T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$3B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:b42787aa-ecbc-46e0-8304-010a20b86668",
-    "companyId": "company_62e8643d84ab56a7ede5a68fb7b6d73f",
-    "company": "Current",
-    "companyDomain": "current.com",
-    "role": "Lead Product Manager, Primacy",
-    "applyUrl": "https://www.landed.jobs/jobs/b42787aa-ecbc-46e0-8304-010a20b86668?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Ab42787aa-ecbc-46e0-8304-010a20b86668",
+    "dedupeKey": "job:8bf98882-17a3-44c2-be59-41a5e43ea4db",
+    "companyId": "company_203311887ecf7346617afa786c254c49",
+    "company": "Addepar",
+    "companyDomain": "addepar.com",
+    "role": "Senior Product Manager - Platform Infrastructure",
+    "applyUrl": "https://www.landed.jobs/jobs/8bf98882-17a3-44c2-be59-41a5e43ea4db?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A8bf98882-17a3-44c2-be59-41a5e43ea4db",
     "location": "New York City, NY",
     "locations": [
       "New York City, NY"
@@ -2698,165 +3383,152 @@
     "region": "us",
     "family": "product_management",
     "level": "senior",
-    "skills": [],
-    "posted": "2026-12-11T22:15:26.000Z",
-    "companyTier": "A",
+    "skills": [
+      "observability",
+      "product strategy"
+    ],
+    "posted": "2026-12-22T22:50:18.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$3.3B valuation",
+      "Series G"
+    ]
+  },
+  {
+    "dedupeKey": "job:7fac6ce2-0392-4baf-9650-640e921da814",
+    "companyId": "company_597f690afabbcb94be5e3e85ec62b1bd",
+    "company": "Gen",
+    "companyDomain": "gendigital.com",
+    "role": "Lead Data Product Manager",
+    "applyUrl": "https://www.landed.jobs/jobs/7fac6ce2-0392-4baf-9650-640e921da814?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A7fac6ce2-0392-4baf-9650-640e921da814",
+    "location": "New York City, NY +2",
+    "locations": [
+      "New York City, NY",
+      "Mountain View, CA",
+      "Tempe, AZ"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "product_management",
+    "level": "staff",
+    "skills": [
+      "Snowflake",
+      "Go",
+      "SQL"
+    ],
+    "posted": "2026-12-22T20:46:20.146Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$16.4B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:cedf4b49-1a94-466b-a503-527728b42a1b",
+    "companyId": "company_2f6bb7ff55aadcc922770f0bdbe255bd",
+    "company": "SandboxAQ",
+    "companyDomain": "sandboxaq.com",
+    "role": "Lead Product Manager, Medical Devices",
+    "applyUrl": "https://www.landed.jobs/jobs/cedf4b49-1a94-466b-a503-527728b42a1b?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Acedf4b49-1a94-466b-a503-527728b42a1b",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "product_management",
+    "level": "staff",
+    "skills": [
+      "product strategy"
+    ],
+    "posted": "2026-12-22T18:31:46.835Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$5.6B valuation",
+      "Series E"
+    ]
+  },
+  {
+    "dedupeKey": "job:1da3b1f2-e847-442d-a98b-37fdac1787e5",
+    "companyId": "company_46f33d5f0982c8afafffef1676187eb3",
+    "company": "Arcadia",
+    "companyDomain": "arcadia.com",
+    "role": "Sr. Product Manager",
+    "applyUrl": "https://www.landed.jobs/jobs/1da3b1f2-e847-442d-a98b-37fdac1787e5?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A1da3b1f2-e847-442d-a98b-37fdac1787e5",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [
+      "AI agents",
+      "go"
+    ],
+    "posted": "2026-12-22T17:01:38.803Z",
+    "companyTier": "B",
     "companyBadges": [
       "$1.5B valuation",
       "Series E"
     ]
   },
   {
-    "dedupeKey": "job:f15feeb6-63b4-4202-9983-f9cfe3ff3c29",
-    "companyId": "company_b56af5d564bb1f330e9c8db07a625d1f",
-    "company": "Horizon3.ai",
-    "companyDomain": "horizon3.ai",
-    "role": "Staff Product Manager, Firewall",
-    "applyUrl": "https://www.landed.jobs/jobs/f15feeb6-63b4-4202-9983-f9cfe3ff3c29?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Af15feeb6-63b4-4202-9983-f9cfe3ff3c29",
-    "location": "San Francisco, CA · New York City, NY",
+    "dedupeKey": "job:2d5f771c-97ec-4a95-915c-a0d23585ce7d",
+    "companyId": "company_46f33d5f0982c8afafffef1676187eb3",
+    "company": "Arcadia",
+    "companyDomain": "arcadia.com",
+    "role": "Sr. Product Manager",
+    "applyUrl": "https://www.landed.jobs/jobs/2d5f771c-97ec-4a95-915c-a0d23585ce7d?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A2d5f771c-97ec-4a95-915c-a0d23585ce7d",
+    "location": "🌐 Remote (US)",
     "locations": [
-      "San Francisco, CA",
-      "New York City, NY"
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [
+      "SOC 2"
+    ],
+    "posted": "2026-12-22T16:32:52.173Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$1.5B valuation",
+      "Series E"
+    ]
+  },
+  {
+    "dedupeKey": "job:d88bd7a9-c98e-4c2d-8c99-544604a8d109",
+    "companyId": "company_6ec584c4f8842dcd65aca977e25d6097",
+    "company": "Snorkel AI",
+    "companyDomain": "snorkel.ai",
+    "role": "Staff Product Manager, Platform",
+    "applyUrl": "https://www.landed.jobs/jobs/d88bd7a9-c98e-4c2d-8c99-544604a8d109?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Ad88bd7a9-c98e-4c2d-8c99-544604a8d109",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
     ],
     "remote": "hybrid",
     "region": "us",
     "family": "product_management",
     "level": "staff",
-    "skills": [
-      "AWS",
-      "Azure"
-    ],
-    "posted": "2026-12-11T19:35:58.051Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Security 50",
-      "$2B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:526489be-75fa-47cd-a8a8-96c878ddd9dc",
-    "companyId": "company_82bcf9f7dd53988a1cd71b62cbafa06f",
-    "company": "ClickHouse",
-    "companyDomain": "clickhouse.com",
-    "role": "Product Manager, Growth",
-    "applyUrl": "https://www.landed.jobs/jobs/526489be-75fa-47cd-a8a8-96c878ddd9dc?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A526489be-75fa-47cd-a8a8-96c878ddd9dc",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US",
-      "Denver, CO",
-      "Chicago, IL",
-      "Seattle, WA",
-      "Austin, TX",
-      "Phoenix, AZ",
-      "New York City, NY",
-      "Los Angeles, CA",
-      "Boston, MA",
-      "San Francisco, CA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "product_management",
-    "level": "",
     "skills": [],
-    "posted": "2026-12-11T19:33:31.533Z",
-    "companyTier": "A",
+    "posted": "2026-12-22T16:10:53.000Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Hot 200",
-      "$15B valuation"
+      "$1.3B valuation",
+      "Series D"
     ]
   },
   {
-    "dedupeKey": "job:40b22493-77d2-4fd9-88e8-f4e693b14583",
-    "companyId": "company_d318762d9a7b1ecbb23619b165e3fabe",
-    "company": "Anthropic",
-    "companyDomain": "anthropic.com",
-    "role": "Product Manager, Compute",
-    "applyUrl": "https://www.landed.jobs/jobs/40b22493-77d2-4fd9-88e8-f4e693b14583?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A40b22493-77d2-4fd9-88e8-f4e693b14583",
-    "location": "San Francisco, CA +2",
-    "locations": [
-      "San Francisco, CA",
-      "New York City, NY",
-      "US"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "",
-    "skills": [
-      "Kubernetes"
-    ],
-    "posted": "2026-12-11T18:39:10.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$965B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:b19cf31b-97b5-42a0-b269-904a00b28abe",
-    "companyId": "company_6cd957379a1b5ae0fdd1bfa0636841b4",
-    "company": "Together AI",
-    "companyDomain": "together.ai",
-    "role": "Staff Product Manager, AI Infrastructure (Fleet Management)",
-    "applyUrl": "https://www.landed.jobs/jobs/b19cf31b-97b5-42a0-b269-904a00b28abe?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Ab19cf31b-97b5-42a0-b269-904a00b28abe",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "staff",
-    "skills": [
-      "node",
-      "model serving",
-      "AI agents"
-    ],
-    "posted": "2026-12-11T18:27:27.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$8.3B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:161f0f9e-a051-40b7-8213-5aef88058ec3",
-    "companyId": "company_8bfbef6809fa36799af70a92b1045958",
-    "company": "MongoDB",
-    "companyDomain": "mongodb.com",
-    "role": "Senior Product Manager, Analytics Engine",
-    "applyUrl": "https://www.landed.jobs/jobs/161f0f9e-a051-40b7-8213-5aef88058ec3?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A161f0f9e-a051-40b7-8213-5aef88058ec3",
-    "location": "Montréal, Canada +3",
-    "locations": [
-      "Montréal, Canada",
-      "Québec, Canada",
-      "Toronto, Canada",
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [
-      "go",
-      "MongoDB",
-      "SQL",
-      "product strategy"
-    ],
-    "posted": "2026-12-11T04:49:20.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Open Source 50",
-      "$27.1B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:b5956293-ba33-489c-aa53-0032fb9823ad",
-    "companyId": "company_8bfbef6809fa36799af70a92b1045958",
-    "company": "MongoDB",
-    "companyDomain": "mongodb.com",
-    "role": "Senior Product Manager, Analytics Engine",
-    "applyUrl": "https://www.landed.jobs/jobs/b5956293-ba33-489c-aa53-0032fb9823ad?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Ab5956293-ba33-489c-aa53-0032fb9823ad",
+    "dedupeKey": "job:80aabcb3-bc1a-4ec9-aa89-25ff90270dde",
+    "companyId": "company_514595f51378b1d48bb3f9d6e588ae61",
+    "company": "Asha Health",
+    "companyDomain": "asha.health",
+    "role": "Product Lead, AI & Growth",
+    "applyUrl": "https://www.landed.jobs/jobs/80aabcb3-bc1a-4ec9-aa89-25ff90270dde?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A80aabcb3-bc1a-4ec9-aa89-25ff90270dde",
     "location": "New York City, NY",
     "locations": [
       "New York City, NY"
@@ -2866,73 +3538,223 @@
     "family": "product_management",
     "level": "senior",
     "skills": [
-      "go",
-      "MongoDB",
-      "SQL",
-      "product strategy"
+      "AI agents"
     ],
-    "posted": "2026-12-11T04:49:16.000Z",
-    "companyTier": "A",
+    "posted": "2026-12-22T03:22:18.084Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Open Source 50",
-      "$27.1B valuation"
+      "YC F24",
+      "Seed"
     ]
   },
   {
-    "dedupeKey": "job:165de6c8-9f69-4424-82df-5021d5808352",
-    "companyId": "company_adf934c7126cde9a756695d296f8bbec",
-    "company": "eBay",
-    "companyDomain": "ebay.com",
-    "role": "Sr. Technical Product Manager",
-    "applyUrl": "https://www.landed.jobs/jobs/165de6c8-9f69-4424-82df-5021d5808352?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A165de6c8-9f69-4424-82df-5021d5808352",
-    "location": "Austin, TX",
+    "dedupeKey": "job:bb5a4cd4-d159-4123-9031-05fb58a80460",
+    "companyId": "company_f6a20a340a458b5adc8692bc9f215d67",
+    "company": "Voya Energy",
+    "companyDomain": "squarespace.com",
+    "role": "Staff Product Manager & Software Engineer, Infrastructure Efficiency",
+    "applyUrl": "https://www.landed.jobs/jobs/bb5a4cd4-d159-4123-9031-05fb58a80460?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Abb5a4cd4-d159-4123-9031-05fb58a80460",
+    "location": "New York City, NY",
     "locations": [
-      "Austin, TX"
+      "New York City, NY"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "product_management",
+    "level": "staff",
+    "skills": [
+      "LLM"
+    ],
+    "posted": "2026-12-22T01:34:06.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$7.2B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:3d5e439e-149e-4749-b24d-a9dad88a523b",
+    "companyId": "company_f6a20a340a458b5adc8692bc9f215d67",
+    "company": "Voya Energy",
+    "companyDomain": "squarespace.com",
+    "role": "Principal Product Manager, Infrastructure",
+    "applyUrl": "https://www.landed.jobs/jobs/3d5e439e-149e-4749-b24d-a9dad88a523b?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A3d5e439e-149e-4749-b24d-a9dad88a523b",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "product_management",
+    "level": "principal",
+    "skills": [
+      "product strategy"
+    ],
+    "posted": "2026-12-22T01:27:31.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$7.2B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:278fdb87-fe66-44ec-80a6-e9211bc1e291",
+    "companyId": "company_75bfd51f25521a9f6db5e5e8b6b0fc4b",
+    "company": "BAE Systems",
+    "companyDomain": "baesystems.com",
+    "role": "– Technical Product Lead – Legal and Global Trade Applications",
+    "applyUrl": "https://www.landed.jobs/jobs/278fdb87-fe66-44ec-80a6-e9211bc1e291?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A278fdb87-fe66-44ec-80a6-e9211bc1e291",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "El Paso, TX"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-22T01:03:01.507Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:e59b6fa8-a761-4f8a-858f-2d1848dffbf6",
+    "companyId": "company_6783ba025766dad2e8a770f4f9fa8fa7",
+    "company": "Adyen",
+    "companyDomain": "adyen.com",
+    "role": "Senior Product Manager, Uplift",
+    "applyUrl": "https://www.landed.jobs/jobs/e59b6fa8-a761-4f8a-858f-2d1848dffbf6?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Ae59b6fa8-a761-4f8a-858f-2d1848dffbf6",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
     ],
     "remote": "hybrid",
     "region": "us",
     "family": "product_management",
     "level": "senior",
-    "skills": [
-      "product strategy"
-    ],
-    "posted": "2026-12-11T00:00:00.000Z",
-    "companyTier": "A",
+    "skills": [],
+    "posted": "2026-12-22T00:21:35.000Z",
+    "companyTier": "B",
     "companyBadges": [
-      "$50.6B valuation",
+      "$32B valuation",
       "Public"
     ]
   },
   {
-    "dedupeKey": "job:2b7ebd0d-114d-42ba-a501-2a32612515a5",
-    "companyId": "company_c26456e17d213224adcbf8ab7cf545a7",
-    "company": "ASML",
-    "companyDomain": "asml.com",
-    "role": "Internship - EUV End to End Industrialization",
-    "applyUrl": "https://www.landed.jobs/jobs/2b7ebd0d-114d-42ba-a501-2a32612515a5?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A2b7ebd0d-114d-42ba-a501-2a32612515a5",
-    "location": "Hillsboro, OR",
+    "dedupeKey": "job:038a8843-b3b3-423b-ab80-3c981463b95d",
+    "companyId": "company_a71556100d3d534bbfd1de2dde6b610f",
+    "company": "United Airlines",
+    "companyDomain": "united.com",
+    "role": "Assistant Product Manager",
+    "applyUrl": "https://www.landed.jobs/jobs/038a8843-b3b3-423b-ab80-3c981463b95d?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A038a8843-b3b3-423b-ab80-3c981463b95d",
+    "location": "Chicago, IL",
     "locations": [
-      "Hillsboro, OR"
+      "Chicago, IL"
     ],
     "remote": "",
     "region": "us",
     "family": "product_management",
-    "level": "intern",
-    "skills": [],
-    "posted": "2026-12-11T00:00:00.000Z",
-    "companyTier": "A",
+    "level": "mid",
+    "skills": [
+      "A/B testing",
+      "usability testing",
+      "SQL",
+      "AWS"
+    ],
+    "posted": "2026-12-22T00:00:00.000Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Power 50",
-      "$632B valuation"
+      "Public"
     ]
   },
   {
-    "dedupeKey": "job:91f59866-d2ad-4038-8f1c-6655aad60d93",
-    "companyId": "company_3a24aa7e02e60b5977c33a8bdcc58353",
-    "company": "DraftKings",
-    "companyDomain": "draftkings.com",
-    "role": "Product Manager II",
-    "applyUrl": "https://www.landed.jobs/jobs/91f59866-d2ad-4038-8f1c-6655aad60d93?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A91f59866-d2ad-4038-8f1c-6655aad60d93",
+    "dedupeKey": "job:0f2c1cdc-9071-4a55-8905-2f8d91681219",
+    "companyId": "company_75f3d63182bdeeb6c00395e656dadafc",
+    "company": "FIS",
+    "companyDomain": "fisglobal.com",
+    "role": "Sr Manager, Commercial Product Management",
+    "applyUrl": "https://www.landed.jobs/jobs/0f2c1cdc-9071-4a55-8905-2f8d91681219?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A0f2c1cdc-9071-4a55-8905-2f8d91681219",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [
+      "go",
+      "Product strategy"
+    ],
+    "posted": "2026-12-22T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$19.3B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:189b4ca4-1ab2-4401-a637-fe56ba8c399a",
+    "companyId": "company_da51505795a3f650af3f7423264a3526",
+    "company": "Motorola Solutions",
+    "companyDomain": "motorolasolutions.com",
+    "role": "Product Owner - Remote",
+    "applyUrl": "https://www.landed.jobs/jobs/189b4ca4-1ab2-4401-a637-fe56ba8c399a?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A189b4ca4-1ab2-4401-a637-fe56ba8c399a",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "product_management",
+    "level": "entry",
+    "skills": [
+      "AWS",
+      "microservices",
+      "Figma"
+    ],
+    "posted": "2026-12-22T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:1ec49fd1-9047-44cf-a187-7ae8924de35b",
+    "companyId": "company_d91d895a1410bab62944c6f4336ac218",
+    "company": "Snap",
+    "companyDomain": "snap.com",
+    "role": "Staff Product Manager, Creator Monetization (Ads)",
+    "applyUrl": "https://www.landed.jobs/jobs/1ec49fd1-9047-44cf-a187-7ae8924de35b?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A1ec49fd1-9047-44cf-a187-7ae8924de35b",
+    "location": "Sunnyvale, CA +4",
+    "locations": [
+      "Sunnyvale, CA",
+      "San Francisco, CA",
+      "Los Angeles, CA",
+      "New York City, NY",
+      "Bellevue, WA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "staff",
+    "skills": [
+      "product strategy"
+    ],
+    "posted": "2026-12-22T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$7.9B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:209eca2e-51a4-450b-b788-fd15058030ef",
+    "companyId": "company_80641756e29e927f68609b3cba4f009d",
+    "company": "Zimmer Biomet",
+    "companyDomain": "zimmerbiomet.com",
+    "role": "Product Specialist",
+    "applyUrl": "https://www.landed.jobs/jobs/209eca2e-51a4-450b-b788-fd15058030ef?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A209eca2e-51a4-450b-b788-fd15058030ef",
     "location": "🌐 Remote (US)",
     "locations": [
       "US"
@@ -2942,20 +3764,91 @@
     "family": "product_management",
     "level": "mid",
     "skills": [],
-    "posted": "2026-12-11T00:00:00.000Z",
-    "companyTier": "A",
+    "posted": "2026-12-22T00:00:00.000Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Digital Media 50",
-      "$11.7B valuation"
+      "Public"
     ]
   },
   {
-    "dedupeKey": "job:ae933201-3458-4ef4-84ad-9062ad2babc8",
-    "companyId": "company_b5f69449ca7b530e0650630af1e38abc",
-    "company": "Broadcom",
-    "companyDomain": "broadcom.com",
-    "role": "Product Marketing",
-    "applyUrl": "https://www.landed.jobs/jobs/ae933201-3458-4ef4-84ad-9062ad2babc8?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Aae933201-3458-4ef4-84ad-9062ad2babc8",
+    "dedupeKey": "job:40a494cb-68e8-4e1a-a205-489b887f3a1f",
+    "companyId": "company_a71556100d3d534bbfd1de2dde6b610f",
+    "company": "United Airlines",
+    "companyDomain": "united.com",
+    "role": "Principal (Senior) Product Manager - IT",
+    "applyUrl": "https://www.landed.jobs/jobs/40a494cb-68e8-4e1a-a205-489b887f3a1f?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A40a494cb-68e8-4e1a-a205-489b887f3a1f",
+    "location": "Chicago, IL",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "principal",
+    "skills": [
+      "A/B testing",
+      "usability testing",
+      "SQL",
+      "AWS"
+    ],
+    "posted": "2026-12-22T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:5c65bd4b-3d7b-4dec-89b8-1069463d9099",
+    "companyId": "company_d8aebc0a9913f5e085ee3299265b315c",
+    "company": "Adobe",
+    "companyDomain": "adobe.com",
+    "role": "Internal Product Manager 4",
+    "applyUrl": "https://www.landed.jobs/jobs/5c65bd4b-3d7b-4dec-89b8-1069463d9099?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A5c65bd4b-3d7b-4dec-89b8-1069463d9099",
+    "location": "San Jose, CA",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-22T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$99.5B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:5f0c5e5b-04cb-49fe-930f-656c2c788b19",
+    "companyId": "company_6d433a63fa12815277e8489db83e5f74",
+    "company": "Yum! Brands",
+    "companyDomain": "yum.com",
+    "role": "Sr. Product Manager II",
+    "applyUrl": "https://www.landed.jobs/jobs/5f0c5e5b-04cb-49fe-930f-656c2c788b19?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A5f0c5e5b-04cb-49fe-930f-656c2c788b19",
+    "location": "Plano, TX",
+    "locations": [
+      "Plano, TX"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-22T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:778a3924-d807-45e3-87cd-7ef37b3c3d4d",
+    "companyId": "company_da51505795a3f650af3f7423264a3526",
+    "company": "Motorola Solutions",
+    "companyDomain": "motorolasolutions.com",
+    "role": "Product Manager - Remote",
+    "applyUrl": "https://www.landed.jobs/jobs/778a3924-d807-45e3-87cd-7ef37b3c3d4d?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A778a3924-d807-45e3-87cd-7ef37b3c3d4d",
     "location": "US",
     "locations": [
       "US"
@@ -2963,13 +3856,877 @@
     "remote": "",
     "region": "us",
     "family": "product_management",
+    "level": "senior",
+    "skills": [
+      "Continuous Discovery",
+      "product metrics",
+      "data to drive prioritization",
+      "AI generated prototypes"
+    ],
+    "posted": "2026-12-22T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:8be1c8f2-1580-4600-9c84-3d0070064204",
+    "companyId": "company_6b8510ec45e00d4e449f6fac0c6ec511",
+    "company": "PayPal",
+    "companyDomain": "paypal.com",
+    "role": "Product Manager - Workday Advance Compensation",
+    "applyUrl": "https://www.landed.jobs/jobs/8be1c8f2-1580-4600-9c84-3d0070064204?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A8be1c8f2-1580-4600-9c84-3d0070064204",
+    "location": "San Jose, CA · Scottsdale, AZ",
+    "locations": [
+      "San Jose, CA",
+      "Scottsdale, AZ"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-22T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$99.5B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:aeb20e0c-dafd-4718-9f5b-9e514dd88522",
+    "companyId": "company_0d41c92e2a48b017251dd17874b55454",
+    "company": "Wolters Kluwer",
+    "companyDomain": "wolterskluwer.com",
+    "role": "Product Management Associate Director (Clinical Research Evidence & AI) – Hybrid (NY/MA) R0061828",
+    "applyUrl": "https://www.landed.jobs/jobs/aeb20e0c-dafd-4718-9f5b-9e514dd88522?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Aaeb20e0c-dafd-4718-9f5b-9e514dd88522",
+    "location": "New York City, NY · Waltham, MA",
+    "locations": [
+      "New York City, NY",
+      "Waltham, MA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "product_management",
+    "level": "director",
+    "skills": [
+      "product strategy",
+      "agentic workflows"
+    ],
+    "posted": "2026-12-22T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$17.4B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:c55bec39-7945-4744-8f14-a9c043f4cb25",
+    "companyId": "company_80641756e29e927f68609b3cba4f009d",
+    "company": "Zimmer Biomet",
+    "companyDomain": "zimmerbiomet.com",
+    "role": "Product Sr Specialist",
+    "applyUrl": "https://www.landed.jobs/jobs/c55bec39-7945-4744-8f14-a9c043f4cb25?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Ac55bec39-7945-4744-8f14-a9c043f4cb25",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-22T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:df3eaa77-dd91-4c9b-88e6-24207b89fa2f",
+    "companyId": "company_0d41c92e2a48b017251dd17874b55454",
+    "company": "Wolters Kluwer",
+    "companyDomain": "wolterskluwer.com",
+    "role": "Lead Technology Product Manager - Patient AI Workflows",
+    "applyUrl": "https://www.landed.jobs/jobs/df3eaa77-dd91-4c9b-88e6-24207b89fa2f?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Adf3eaa77-dd91-4c9b-88e6-24207b89fa2f",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US",
+      "Illinois, IL",
+      "Texas, TX",
+      "Florida, NY",
+      "Colorado, CO",
+      "New York City, NY",
+      "Wisconsin, WI",
+      "Indiana, PA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [
+      "go",
+      "product discovery"
+    ],
+    "posted": "2026-12-22T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$17.4B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:e1359791-557f-4df0-916c-7fc2038f3fcf",
+    "companyId": "company_a71556100d3d534bbfd1de2dde6b610f",
+    "company": "United Airlines",
+    "companyDomain": "united.com",
+    "role": "Product Manager - IT",
+    "applyUrl": "https://www.landed.jobs/jobs/e1359791-557f-4df0-916c-7fc2038f3fcf?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Ae1359791-557f-4df0-916c-7fc2038f3fcf",
+    "location": "Chicago, IL",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "",
+    "skills": [
+      "A/B testing",
+      "usability testing",
+      "SQL",
+      "AWS"
+    ],
+    "posted": "2026-12-22T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:fb5050d8-9ce2-4b7e-bd6e-d19b53ee41ed",
+    "companyId": "company_1fb60306dfee429de8a4090c4d118342",
+    "company": "Expedia",
+    "companyDomain": "expediagroup.com",
+    "role": "Sr. Product Manager, EG Advertising - Travel Supply Campaigns",
+    "applyUrl": "https://www.landed.jobs/jobs/fb5050d8-9ce2-4b7e-bd6e-d19b53ee41ed?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Afb5050d8-9ce2-4b7e-bd6e-d19b53ee41ed",
+    "location": "Seattle, WA +2",
+    "locations": [
+      "Seattle, WA",
+      "Chicago, IL",
+      "San Jose, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [
+      "product strategy"
+    ],
+    "posted": "2026-12-22T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$35.4B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:8b0d538d-c907-474e-a2b2-00e063a2fdbd",
+    "companyId": "company_014caa3b6c6edf28f64f2e2e9365d13b",
+    "company": "Vultr",
+    "companyDomain": "vultr.com",
+    "role": "Staff Product Manager, Dedicated AI Infrastructure",
+    "applyUrl": "https://www.landed.jobs/jobs/8b0d538d-c907-474e-a2b2-00e063a2fdbd?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A8b0d538d-c907-474e-a2b2-00e063a2fdbd",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "product_management",
     "level": "staff",
     "skills": [],
-    "posted": "2026-12-11T00:00:00.000Z",
-    "companyTier": "A",
+    "posted": "2026-12-21T22:45:20.957Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Power 50",
-      "$1.9T valuation"
+      "$3.5B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:fe32014c-91a8-44be-a1bc-3daebb3b6991",
+    "companyId": "company_0066d424c369cc03d95c3257235e004e",
+    "company": "Chime",
+    "companyDomain": "chime.com",
+    "role": "Lending Product Manager",
+    "applyUrl": "https://www.landed.jobs/jobs/fe32014c-91a8-44be-a1bc-3daebb3b6991?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Afe32014c-91a8-44be-a1bc-3daebb3b6991",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [
+      "product strategy"
+    ],
+    "posted": "2026-12-21T22:39:06.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$8.8B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:8f0b40d3-72f7-478b-9256-cf66977a4023",
+    "companyId": "company_597f690afabbcb94be5e3e85ec62b1bd",
+    "company": "Gen",
+    "companyDomain": "gendigital.com",
+    "role": "Director of Product, Personalization",
+    "applyUrl": "https://www.landed.jobs/jobs/8f0b40d3-72f7-478b-9256-cf66977a4023?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A8f0b40d3-72f7-478b-9256-cf66977a4023",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "product_management",
+    "level": "director",
+    "skills": [
+      "personalization",
+      "recommendation",
+      "ranking",
+      "data science",
+      "ML engineering",
+      "experimentation",
+      "product strategy",
+      "roadmap",
+      "CRM",
+      "push notifications",
+      "in-app messaging"
+    ],
+    "posted": "2026-12-21T22:02:52.787Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$16.4B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:5a1a1308-c2ab-4603-af13-c4ca2cfc7258",
+    "companyId": "company_564f1a28d664e7fa079d7e749e85c0f4",
+    "company": "AlphaSense",
+    "companyDomain": "alpha-sense.com",
+    "role": "Associated Product Manager - Broker & Market Research",
+    "applyUrl": "https://www.landed.jobs/jobs/5a1a1308-c2ab-4603-af13-c4ca2cfc7258?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A5a1a1308-c2ab-4603-af13-c4ca2cfc7258",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "New York City, NY",
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "product_management",
+    "level": "mid",
+    "skills": [
+      "AI agents",
+      "LLMs"
+    ],
+    "posted": "2026-12-21T21:47:37.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$7.5B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:c465a77b-c791-4689-aa16-313323927e80",
+    "companyId": "company_9957a10a3381438cae32f699b9827b44",
+    "company": "SoFi",
+    "companyDomain": "sofi.com",
+    "role": "Principal Product Manager",
+    "applyUrl": "https://www.landed.jobs/jobs/c465a77b-c791-4689-aa16-313323927e80?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Ac465a77b-c791-4689-aa16-313323927e80",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Seattle, WA",
+      "San Francisco, CA",
+      "New York City, NY"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "product_management",
+    "level": "principal",
+    "skills": [],
+    "posted": "2026-12-21T20:43:16.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$21B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:8d47d764-8cc1-4e10-a84b-1995aeee2048",
+    "companyId": "company_39debb273ba27fdf4e319324920b8aea",
+    "company": "Zocdoc",
+    "companyDomain": "zocdoc.com",
+    "role": "Staff Product Manager",
+    "applyUrl": "https://www.landed.jobs/jobs/8d47d764-8cc1-4e10-a84b-1995aeee2048?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A8d47d764-8cc1-4e10-a84b-1995aeee2048",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "product_management",
+    "level": "staff",
+    "skills": [
+      "product strategy"
+    ],
+    "posted": "2026-12-21T20:24:48.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$1.8B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:bbe35421-fc45-4bf8-8588-b6293f7dbffd",
+    "companyId": "company_ff4b7edc9dcad53121a6330809d381c1",
+    "company": "NICE",
+    "companyDomain": "nice.com",
+    "role": "Senior Marketing Operations Manager, MarTech & AI",
+    "applyUrl": "https://www.landed.jobs/jobs/bbe35421-fc45-4bf8-8588-b6293f7dbffd?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Abbe35421-fc45-4bf8-8588-b6293f7dbffd",
+    "location": "Hoboken, NJ",
+    "locations": [
+      "Hoboken, NJ"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [
+      "Marketo"
+    ],
+    "posted": "2026-12-21T20:08:43.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$5.8B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:dac51f15-03d9-4b40-ac1e-5fe76cbf53ca",
+    "companyId": "company_7ab33689905f5c0d533f76f1ba1068bd",
+    "company": "F2",
+    "companyDomain": "f2.ai",
+    "role": "Product Manager",
+    "applyUrl": "https://www.landed.jobs/jobs/dac51f15-03d9-4b40-ac1e-5fe76cbf53ca?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Adac51f15-03d9-4b40-ac1e-5fe76cbf53ca",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "product_management",
+    "level": "mid",
+    "skills": [
+      "SOC 2"
+    ],
+    "posted": "2026-12-21T16:19:16.490Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "YC S25",
+      "Seed"
+    ]
+  },
+  {
+    "dedupeKey": "job:ec498e85-94ae-4279-9b93-669f8dfbe1f4",
+    "companyId": "company_3b6ffdb108242e3d348bddda958cf494",
+    "company": "Komodo Health",
+    "companyDomain": "komodohealth.com",
+    "role": "Analytic Product Owner, Marmot Commercial Analytics",
+    "applyUrl": "https://www.landed.jobs/jobs/ec498e85-94ae-4279-9b93-669f8dfbe1f4?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Aec498e85-94ae-4279-9b93-669f8dfbe1f4",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "product_management",
+    "level": "",
+    "skills": [],
+    "posted": "2026-12-21T15:42:38.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$3.3B valuation",
+      "Series E"
+    ]
+  },
+  {
+    "dedupeKey": "job:5131c5b7-98d8-4198-bd03-5108a260a108",
+    "companyId": "company_3b6ffdb108242e3d348bddda958cf494",
+    "company": "Komodo Health",
+    "companyDomain": "komodohealth.com",
+    "role": "Data Product Owner, Remittances",
+    "applyUrl": "https://www.landed.jobs/jobs/5131c5b7-98d8-4198-bd03-5108a260a108?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A5131c5b7-98d8-4198-bd03-5108a260a108",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "product_management",
+    "level": "",
+    "skills": [],
+    "posted": "2026-12-21T15:42:15.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$3.3B valuation",
+      "Series E"
+    ]
+  },
+  {
+    "dedupeKey": "job:de9c24f4-1979-4d31-8f4b-a7441135420c",
+    "companyId": "company_3b6ffdb108242e3d348bddda958cf494",
+    "company": "Komodo Health",
+    "companyDomain": "komodohealth.com",
+    "role": "Data Product Owner, Patient Mastering & Linkage",
+    "applyUrl": "https://www.landed.jobs/jobs/de9c24f4-1979-4d31-8f4b-a7441135420c?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Ade9c24f4-1979-4d31-8f4b-a7441135420c",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "product_management",
+    "level": "",
+    "skills": [],
+    "posted": "2026-12-21T15:42:13.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$3.3B valuation",
+      "Series E"
+    ]
+  },
+  {
+    "dedupeKey": "job:e99e8400-8f6d-4935-b31b-6c4d70840ab9",
+    "companyId": "company_3b6ffdb108242e3d348bddda958cf494",
+    "company": "Komodo Health",
+    "companyDomain": "komodohealth.com",
+    "role": "Data Product Owner, Map Retrieval & Configuration",
+    "applyUrl": "https://www.landed.jobs/jobs/e99e8400-8f6d-4935-b31b-6c4d70840ab9?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Ae99e8400-8f6d-4935-b31b-6c4d70840ab9",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "product_management",
+    "level": "",
+    "skills": [],
+    "posted": "2026-12-21T15:42:10.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$3.3B valuation",
+      "Series E"
+    ]
+  },
+  {
+    "dedupeKey": "job:0c50dbcb-ff0b-4401-befe-9e20fc2ca830",
+    "companyId": "company_23034e44fe890ce6816185a58ba8b31b",
+    "company": "Cerebras Systems",
+    "companyDomain": "cerebras.net",
+    "role": "Director of Product, Self-Service Neocloud",
+    "applyUrl": "https://www.landed.jobs/jobs/0c50dbcb-ff0b-4401-befe-9e20fc2ca830?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A0c50dbcb-ff0b-4401-befe-9e20fc2ca830",
+    "location": "Sunnyvale, CA",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "product_management",
+    "level": "director",
+    "skills": [
+      "Product strategy"
+    ],
+    "posted": "2026-12-21T15:31:18.237Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Series G"
+    ]
+  },
+  {
+    "dedupeKey": "job:6f91f0bd-f03b-4e74-97ca-d9e329c52059",
+    "companyId": "company_a49f5fecbfe68fccca83d08decc022d9",
+    "company": "Traba",
+    "companyDomain": "traba.work",
+    "role": "Senior Product Manager (AI Agents)",
+    "applyUrl": "https://www.landed.jobs/jobs/6f91f0bd-f03b-4e74-97ca-d9e329c52059?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A6f91f0bd-f03b-4e74-97ca-d9e329c52059",
+    "location": "New York City, NY · San Francisco, CA",
+    "locations": [
+      "New York City, NY",
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [
+      "product strategy"
+    ],
+    "posted": "2026-12-21T14:06:28.776Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$120M valuation",
+      "Series A"
+    ]
+  },
+  {
+    "dedupeKey": "job:0f6e5b2a-df23-4b56-b317-3ece030b6828",
+    "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
+    "company": "Cisco",
+    "companyDomain": "cisco.com",
+    "role": "Senior Director, Product Management (Silicon One)",
+    "applyUrl": "https://www.landed.jobs/jobs/0f6e5b2a-df23-4b56-b317-3ece030b6828?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A0f6e5b2a-df23-4b56-b317-3ece030b6828",
+    "location": "San Jose, CA",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "director",
+    "skills": [],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:1086d954-ec5d-4e15-b67b-881af529ec8d",
+    "companyId": "company_6b8510ec45e00d4e449f6fac0c6ec511",
+    "company": "PayPal",
+    "companyDomain": "paypal.com",
+    "role": "Sr Product Manager",
+    "applyUrl": "https://www.landed.jobs/jobs/1086d954-ec5d-4e15-b67b-881af529ec8d?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A1086d954-ec5d-4e15-b67b-881af529ec8d",
+    "location": "San Jose, CA · Austin, TX",
+    "locations": [
+      "San Jose, CA",
+      "Austin, TX"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [
+      "product strategy",
+      "SQL"
+    ],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$99.5B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:3a0b0e9a-7d12-4e4c-8a3c-5fbc6604c650",
+    "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
+    "company": "Cisco",
+    "companyDomain": "cisco.com",
+    "role": "Engineering Pluggable Optics Product Manager",
+    "applyUrl": "https://www.landed.jobs/jobs/3a0b0e9a-7d12-4e4c-8a3c-5fbc6604c650?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A3a0b0e9a-7d12-4e4c-8a3c-5fbc6604c650",
+    "location": "San Jose, CA",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [
+      "go",
+      "product strategy"
+    ],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:3d3de37a-09b0-4408-b065-89d30fd4ae0b",
+    "companyId": "company_da51505795a3f650af3f7423264a3526",
+    "company": "Motorola Solutions",
+    "companyDomain": "motorolasolutions.com",
+    "role": "Principal Technical Program Manager - Computer Vision",
+    "applyUrl": "https://www.landed.jobs/jobs/3d3de37a-09b0-4408-b065-89d30fd4ae0b?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A3d3de37a-09b0-4408-b065-89d30fd4ae0b",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Waltham, MA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "product_management",
+    "level": "principal",
+    "skills": [
+      "Computer Vision",
+      "model serving"
+    ],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:4a8bcca2-4467-4a48-a723-995f361065a6",
+    "companyId": "company_67037bf0aa492bd826e82f670f46e6ba",
+    "company": "Nike",
+    "companyDomain": "nike.com",
+    "role": "Senior Manager, Footwear Product Line Management, Local Creation NA",
+    "applyUrl": "https://www.landed.jobs/jobs/4a8bcca2-4467-4a48-a723-995f361065a6?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A4a8bcca2-4467-4a48-a723-995f361065a6",
+    "location": "Beaverton, OR",
+    "locations": [
+      "Beaverton, OR"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:5582e74a-5699-4d60-9dea-168360e395b0",
+    "companyId": "company_c1c0e2052cfbf20e52006fd9ad0e5329",
+    "company": "Blackbaud",
+    "companyDomain": "blackbaud.com",
+    "role": "Principal Product Manager, Awareness to Revenue",
+    "applyUrl": "https://www.landed.jobs/jobs/5582e74a-5699-4d60-9dea-168360e395b0?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A5582e74a-5699-4d60-9dea-168360e395b0",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "product_management",
+    "level": "principal",
+    "skills": [
+      "product strategy",
+      "go",
+      "Salesforce"
+    ],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$2B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:6b6f0689-60b4-4dd5-ae45-ae4fe46b6894",
+    "companyId": "company_03866735a7929b513430a27473f5caa7",
+    "company": "Fiserv",
+    "companyDomain": "fiserv.com",
+    "role": "Product Manager - Settlement Controls & Solutions",
+    "applyUrl": "https://www.landed.jobs/jobs/6b6f0689-60b4-4dd5-ae45-ae4fe46b6894?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A6b6f0689-60b4-4dd5-ae45-ae4fe46b6894",
+    "location": "Hagerstown, MD · Coral Springs, FL",
+    "locations": [
+      "Hagerstown, MD",
+      "Coral Springs, FL"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [
+      "Product Strategy"
+    ],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$28.8B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:843a4131-2d0c-4a7e-a6dd-44da77ad1653",
+    "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
+    "company": "Cisco",
+    "companyDomain": "cisco.com",
+    "role": "Product Manager, Campus Switching Management Platforms (Remote)",
+    "applyUrl": "https://www.landed.jobs/jobs/843a4131-2d0c-4a7e-a6dd-44da77ad1653?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A843a4131-2d0c-4a7e-a6dd-44da77ad1653",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [
+      "Product Strategy",
+      "go"
+    ],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:851cbf9b-63ac-4b93-9ce9-0abf1c3cc5c1",
+    "companyId": "company_e30e56d309468ded6ff9d1fbc80ec130",
+    "company": "GE HealthCare",
+    "companyDomain": "gehealthcare.com",
+    "role": "ASC Portfolio Strategy Director",
+    "applyUrl": "https://www.landed.jobs/jobs/851cbf9b-63ac-4b93-9ce9-0abf1c3cc5c1?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A851cbf9b-63ac-4b93-9ce9-0abf1c3cc5c1",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "product_management",
+    "level": "director",
+    "skills": [],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:8aa16208-2675-424c-9744-a55dc3098c3c",
+    "companyId": "company_75f3d63182bdeeb6c00395e656dadafc",
+    "company": "FIS",
+    "companyDomain": "fisglobal.com",
+    "role": "Legal Operations & Services Senior Analyst",
+    "applyUrl": "https://www.landed.jobs/jobs/8aa16208-2675-424c-9744-a55dc3098c3c?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A8aa16208-2675-424c-9744-a55dc3098c3c",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [
+      "Salesforce"
+    ],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$19.3B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:b3a585c9-b291-43b2-8922-9421159d26fa",
+    "companyId": "company_6740a0e6dd230350eae2c785d4105c9c",
+    "company": "ITW",
+    "companyDomain": "itw.com",
+    "role": "Global Segment Manager",
+    "applyUrl": "https://www.landed.jobs/jobs/b3a585c9-b291-43b2-8922-9421159d26fa?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Ab3a585c9-b291-43b2-8922-9421159d26fa",
+    "location": "Norwood, MA",
+    "locations": [
+      "Norwood, MA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [
+      "strategic marketing",
+      "product management",
+      "business leadership",
+      "applications engineering",
+      "commercial leadership"
+    ],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:d37ea7ac-4ef2-4cc6-85bf-b87a51518c78",
+    "companyId": "company_d4ed29c11d3e1867937f29b4a7b35de5",
+    "company": "RELX",
+    "companyDomain": "relx.com",
+    "role": "Product Manager, AI Operations",
+    "applyUrl": "https://www.landed.jobs/jobs/d37ea7ac-4ef2-4cc6-85bf-b87a51518c78?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Ad37ea7ac-4ef2-4cc6-85bf-b87a51518c78",
+    "location": "Alpharetta, GA",
+    "locations": [
+      "Alpharetta, GA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "product_management",
+    "level": "mid",
+    "skills": [
+      "AI agents"
+    ],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$61.5B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:ea0498c3-6750-41a0-b183-0795dd67cf93",
+    "companyId": "company_d4ed29c11d3e1867937f29b4a7b35de5",
+    "company": "RELX",
+    "companyDomain": "relx.com",
+    "role": "Product Consultant, AI Transformation",
+    "applyUrl": "https://www.landed.jobs/jobs/ea0498c3-6750-41a0-b183-0795dd67cf93?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Aea0498c3-6750-41a0-b183-0795dd67cf93",
+    "location": "Alpharetta, GA",
+    "locations": [
+      "Alpharetta, GA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [
+      "AI agents",
+      "go",
+      "product strategy"
+    ],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$61.5B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:f86f8bd4-1938-48bf-8c0e-d01c3b0398a0",
+    "companyId": "company_6740a0e6dd230350eae2c785d4105c9c",
+    "company": "ITW",
+    "companyDomain": "itw.com",
+    "role": "Global Product Manager - Wipers",
+    "applyUrl": "https://www.landed.jobs/jobs/f86f8bd4-1938-48bf-8c0e-d01c3b0398a0?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Af86f8bd4-1938-48bf-8c0e-d01c3b0398a0",
+    "location": "Kernersville, NC",
+    "locations": [
+      "Kernersville, NC"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [
+      "Power BI",
+      "Salesforce"
+    ],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
     ]
   },
   {
@@ -3025,7 +4782,7 @@
     "companyId": "company_9ffde7c93203599e90ab7b34364c2e95",
     "company": "OpusClip",
     "companyDomain": "opus.pro",
-    "role": "Product Manager Intern",
+    "role": "AI Product Manager Intern",
     "applyUrl": "https://www.landed.jobs/jobs/c64fa8a8-55b9-4a31-aafb-35905ada3d80?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Ac64fa8a8-55b9-4a31-aafb-35905ada3d80",
     "location": "Mountain View, CA",
     "locations": [
@@ -3247,7 +5004,7 @@
     "companyId": "company_5fbd59d8e9c61ae85dcdb87de5c0edd3",
     "company": "Clear Labs",
     "companyDomain": "clearlabs.com",
-    "role": "Senior Product Manager, Retention",
+    "role": "Senior Product Manager, Retention and Payments",
     "applyUrl": "https://www.landed.jobs/jobs/fce53e89-eccf-4eff-95db-9207ac457edc?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Afce53e89-eccf-4eff-95db-9207ac457edc",
     "location": "New York City, NY",
     "locations": [
@@ -3441,6 +5198,107 @@
     "companyTier": "B",
     "companyBadges": [
       "$39.6B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:19dfacde-c231-4593-8c0a-a1d55213d6f0",
+    "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
+    "company": "Capital One",
+    "companyDomain": "capitalone.com",
+    "role": "Sr. Director, Product Management - Capital Markets & Analytics",
+    "applyUrl": "https://www.landed.jobs/jobs/19dfacde-c231-4593-8c0a-a1d55213d6f0?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A19dfacde-c231-4593-8c0a-a1d55213d6f0",
+    "location": "McLean, VA +3",
+    "locations": [
+      "McLean, VA",
+      "Cambridge, MA",
+      "Richmond, VA",
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "director",
+    "skills": [],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:1eda516e-95f7-45fe-a418-8f627b8f9473",
+    "companyId": "company_d054c863b696cc7fead1b7919389bafe",
+    "company": "Caesars Entertainment",
+    "companyDomain": "caesars.com",
+    "role": "Senior Product Director, Payments & Risk",
+    "applyUrl": "https://www.landed.jobs/jobs/1eda516e-95f7-45fe-a418-8f627b8f9473?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A1eda516e-95f7-45fe-a418-8f627b8f9473",
+    "location": "Jersey City, NJ",
+    "locations": [
+      "Jersey City, NJ"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "product_management",
+    "level": "director",
+    "skills": [
+      "product strategy"
+    ],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:23586a0b-b3f2-414f-9415-ccacd794f464",
+    "companyId": "company_438cd59b0714655b3b128e2dff6daebc",
+    "company": "Cigna",
+    "companyDomain": "cigna.com",
+    "role": "Managed Care Pharmacist Resident - Evernorth - Remote/Hybrid (Product Strategy & Development)",
+    "applyUrl": "https://www.landed.jobs/jobs/23586a0b-b3f2-414f-9415-ccacd794f464?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A23586a0b-b3f2-414f-9415-ccacd794f464",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Bloomington, MN",
+      "Morris Plains, NJ",
+      "St. Louis, MO"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "product_management",
+    "level": "entry",
+    "skills": [
+      "Product Strategy"
+    ],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:27e2d70d-f4aa-48cf-9654-e89edff03c21",
+    "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
+    "company": "Capital One",
+    "companyDomain": "capitalone.com",
+    "role": "Senior Manager, Product Manager- Risk Management, Compliance and Ethics",
+    "applyUrl": "https://www.landed.jobs/jobs/27e2d70d-f4aa-48cf-9654-e89edff03c21?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A27e2d70d-f4aa-48cf-9654-e89edff03c21",
+    "location": "New York City, NY +2",
+    "locations": [
+      "New York City, NY",
+      "Richmond, VA",
+      "McLean, VA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [
+      "product discovery"
+    ],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
       "Public"
     ]
   },
@@ -3658,6 +5516,29 @@
     ]
   },
   {
+    "dedupeKey": "job:6ea904af-ecaa-44c8-be6b-c5f528b195fd",
+    "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
+    "company": "Capital One",
+    "companyDomain": "capitalone.com",
+    "role": "Manager, Product Management- Card Account Participant Services",
+    "applyUrl": "https://www.landed.jobs/jobs/6ea904af-ecaa-44c8-be6b-c5f528b195fd?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A6ea904af-ecaa-44c8-be6b-c5f528b195fd",
+    "location": "McLean, VA · New York City, NY",
+    "locations": [
+      "McLean, VA",
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:708f01f0-e623-4452-a5f6-3246703fb5b5",
     "companyId": "company_c0df3da73ab6a4f316b6352d5ded4778",
     "company": "HP",
@@ -3680,6 +5561,35 @@
     "companyTier": "B",
     "companyBadges": [
       "$24.9B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:732d04c8-dac4-4cf4-b273-cba1c94312b7",
+    "companyId": "company_d7b824f4372bb3451701af40e8055d08",
+    "company": "Thomson Reuters",
+    "companyDomain": "thomsonreuters.com",
+    "role": "Director of Product — SafeSend (Gather & Deliver)",
+    "applyUrl": "https://www.landed.jobs/jobs/732d04c8-dac4-4cf4-b273-cba1c94312b7?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A732d04c8-dac4-4cf4-b273-cba1c94312b7",
+    "location": "Frisco, TX +5",
+    "locations": [
+      "Frisco, TX",
+      "New York City, NY",
+      "Washington, WA",
+      "Toronto, Canada",
+      "Ann Arbor, MI",
+      "Eagan, MN"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "product_management",
+    "level": "director",
+    "skills": [
+      "building and productizing platform, API or developer-facing products"
+    ],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
       "Public"
     ]
   },
@@ -3968,6 +5878,33 @@
     ]
   },
   {
+    "dedupeKey": "job:dd9c75af-aab6-4f7d-b235-b6be78a961b5",
+    "companyId": "company_d7b824f4372bb3451701af40e8055d08",
+    "company": "Thomson Reuters",
+    "companyDomain": "thomsonreuters.com",
+    "role": "Vice President, Product Management - Government",
+    "applyUrl": "https://www.landed.jobs/jobs/dd9c75af-aab6-4f7d-b235-b6be78a961b5?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Add9c75af-aab6-4f7d-b235-b6be78a961b5",
+    "location": "New York City, NY +3",
+    "locations": [
+      "New York City, NY",
+      "Frisco, TX",
+      "Ann Arbor, MI",
+      "Eagan, MN"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "product_management",
+    "level": "vp",
+    "skills": [
+      "go"
+    ],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:f4a93bd2-b4f5-4d04-80b6-faada7d9456e",
     "companyId": "company_67037bf0aa492bd826e82f670f46e6ba",
     "company": "Nike",
@@ -4016,6 +5953,33 @@
     "companyTier": "B",
     "companyBadges": [
       "$13.8B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:fcfec3db-a779-46fc-8ab9-b467eaaa04ad",
+    "companyId": "company_6b8510ec45e00d4e449f6fac0c6ec511",
+    "company": "PayPal",
+    "companyDomain": "paypal.com",
+    "role": "Lead Product Manager, Venmo Deposits & Funds In",
+    "applyUrl": "https://www.landed.jobs/jobs/fcfec3db-a779-46fc-8ab9-b467eaaa04ad?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Afcfec3db-a779-46fc-8ab9-b467eaaa04ad",
+    "location": "New York City, NY +2",
+    "locations": [
+      "New York City, NY",
+      "Chicago, IL",
+      "San Jose, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [
+      "rails"
+    ],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$99.5B valuation",
       "Public"
     ]
   },
@@ -4560,6 +6524,34 @@
     ]
   },
   {
+    "dedupeKey": "job:7c45eee6-2bf0-432f-b72a-2ddd8d5f48ee",
+    "companyId": "company_44fa6b50c755aac9f8df7257aaa72246",
+    "company": "Samsung",
+    "companyDomain": "samsung.com",
+    "role": "Senior Manager, Product Management - Channel Marketing (Plano, TX)",
+    "applyUrl": "https://www.landed.jobs/jobs/7c45eee6-2bf0-432f-b72a-2ddd8d5f48ee?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A7c45eee6-2bf0-432f-b72a-2ddd8d5f48ee",
+    "location": "Plano, TX",
+    "locations": [
+      "Plano, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [
+      "product/brand marketing and communication skills",
+      "Product lifecycle management experience",
+      "P&L management experience",
+      "Microsoft Office (e.g., Excel, PowerPoint, Word)"
+    ],
+    "posted": "2026-12-17T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$1.2T valuation",
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:7c61ea69-4414-405a-8fe8-a2cc68c19931",
     "companyId": "company_1602175679fde8ffc08d94936224d391",
     "company": "Academy Sports + Outdoors",
@@ -4687,26 +6679,29 @@
     ]
   },
   {
-    "dedupeKey": "job:a66d5698-5562-479f-9bf2-b7ce7183526b",
-    "companyId": "company_6b8510ec45e00d4e449f6fac0c6ec511",
-    "company": "PayPal",
-    "companyDomain": "paypal.com",
-    "role": "Lead Product Manager - Venmo Commerce Ecosystem",
-    "applyUrl": "https://www.landed.jobs/jobs/a66d5698-5562-479f-9bf2-b7ce7183526b?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Aa66d5698-5562-479f-9bf2-b7ce7183526b",
-    "location": "New York City, NY · San Jose, CA",
+    "dedupeKey": "job:c27c3405-d079-4d0d-bfd4-da1f6c01ff40",
+    "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
+    "company": "Cisco",
+    "companyDomain": "cisco.com",
+    "role": "Principal Product Management Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/c27c3405-d079-4d0d-bfd4-da1f6c01ff40?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Ac27c3405-d079-4d0d-bfd4-da1f6c01ff40",
+    "location": "Milpitas, CA · Seattle, WA",
     "locations": [
-      "New York City, NY",
-      "San Jose, CA"
+      "Milpitas, CA",
+      "Seattle, WA"
     ],
-    "remote": "hybrid",
+    "remote": "",
     "region": "us",
     "family": "product_management",
-    "level": "senior",
-    "skills": [],
+    "level": "principal",
+    "skills": [
+      "LLM",
+      "model evaluation",
+      "RAG"
+    ],
     "posted": "2026-12-17T00:00:00.000Z",
     "companyTier": "B",
     "companyBadges": [
-      "$99.5B valuation",
       "Public"
     ]
   },
@@ -4772,29 +6767,6 @@
     "companyTier": "B",
     "companyBadges": [
       "$74.2B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:d8c94720-e088-4a0d-b42c-84c7b0310404",
-    "companyId": "company_7349adb1e0982b0b117b6ca1bd096c75",
-    "company": "Trimble",
-    "companyDomain": "trimble.com",
-    "role": "Product Management Intern",
-    "applyUrl": "https://www.landed.jobs/jobs/d8c94720-e088-4a0d-b42c-84c7b0310404?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Ad8c94720-e088-4a0d-b42c-84c7b0310404",
-    "location": "Westminster, CO",
-    "locations": [
-      "Westminster, CO"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "intern",
-    "skills": [],
-    "posted": "2026-12-17T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$13.2B valuation",
       "Public"
     ]
   },
@@ -5255,29 +7227,6 @@
     ]
   },
   {
-    "dedupeKey": "job:d64d9935-5b09-40e7-b784-aa1c1a3ac20a",
-    "companyId": "company_2412a11d937cd925979b43ccc383e95f",
-    "company": "Texas Instruments",
-    "companyDomain": "ti.com",
-    "role": "Systems Engineering Manager",
-    "applyUrl": "https://www.landed.jobs/jobs/d64d9935-5b09-40e7-b784-aa1c1a3ac20a?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Ad64d9935-5b09-40e7-b784-aa1c1a3ac20a",
-    "location": "Dallas, TX · Sugar Land, TX",
-    "locations": [
-      "Dallas, TX",
-      "Sugar Land, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-16T00:25:03.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:02346a73-330c-43eb-91b3-91c798c2119f",
     "companyId": "company_7349adb1e0982b0b117b6ca1bd096c75",
     "company": "Trimble",
@@ -5321,42 +7270,6 @@
     "posted": "2026-12-16T00:00:00.000Z",
     "companyTier": "B",
     "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:232c29c7-bc24-4cde-88dd-1441d8ca75b6",
-    "companyId": "company_0d41c92e2a48b017251dd17874b55454",
-    "company": "Wolters Kluwer",
-    "companyDomain": "wolterskluwer.com",
-    "role": "Lead Technology Product Manager - Medical Research",
-    "applyUrl": "https://www.landed.jobs/jobs/232c29c7-bc24-4cde-88dd-1441d8ca75b6?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A232c29c7-bc24-4cde-88dd-1441d8ca75b6",
-    "location": "Philadelphia, PA +8",
-    "locations": [
-      "Philadelphia, PA",
-      "Coppell, TX",
-      "Tampa, FL",
-      "Austin, TX",
-      "Waltham, MA",
-      "Princeton, NJ",
-      "Kennesaw, GA",
-      "New York City, NY",
-      "Greenwood Village, CO"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [
-      "LLMs",
-      "product strategy",
-      "retrieval-augmented generation",
-      "model evaluation"
-    ],
-    "posted": "2026-12-16T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$17.4B valuation",
       "Public"
     ]
   },
@@ -5406,6 +7319,32 @@
     "companyTier": "B",
     "companyBadges": [
       "$74.2B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:394c43b7-9bdb-497c-a834-20c39235fcf5",
+    "companyId": "company_f7c7888938d9e6732218edf477b3cfe5",
+    "company": "Entegris",
+    "companyDomain": "entegris.com",
+    "role": "Director, Product Management",
+    "applyUrl": "https://www.landed.jobs/jobs/394c43b7-9bdb-497c-a834-20c39235fcf5?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A394c43b7-9bdb-497c-a834-20c39235fcf5",
+    "location": "Colorado Springs, CO · Denver, CO",
+    "locations": [
+      "Colorado Springs, CO",
+      "Denver, CO"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "product_management",
+    "level": "director",
+    "skills": [
+      "product strategy"
+    ],
+    "posted": "2026-12-16T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$18.2B valuation",
       "Public"
     ]
   },
@@ -5526,34 +7465,6 @@
     "skills": [
       "product strategy",
       "Power BI"
-    ],
-    "posted": "2026-12-16T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:72188c62-ad9b-4c1f-89e8-428c82e14eee",
-    "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
-    "company": "Cisco",
-    "companyDomain": "cisco.com",
-    "role": "AI Services Researcher",
-    "applyUrl": "https://www.landed.jobs/jobs/72188c62-ad9b-4c1f-89e8-428c82e14eee?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A72188c62-ad9b-4c1f-89e8-428c82e14eee",
-    "location": "San Jose, CA · US",
-    "locations": [
-      "San Jose, CA",
-      "US"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "mid",
-    "skills": [
-      "market research",
-      "competitive analysis",
-      "storytelling",
-      "communication skills"
     ],
     "posted": "2026-12-16T00:00:00.000Z",
     "companyTier": "B",
@@ -5687,6 +7598,30 @@
     ]
   },
   {
+    "dedupeKey": "job:b91399e9-1e78-41a1-93d1-9ed4b9a397d7",
+    "companyId": "company_438cd59b0714655b3b128e2dff6daebc",
+    "company": "Cigna",
+    "companyDomain": "cigna.com",
+    "role": "AI Decision Intelligence Product Director",
+    "applyUrl": "https://www.landed.jobs/jobs/b91399e9-1e78-41a1-93d1-9ed4b9a397d7?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Ab91399e9-1e78-41a1-93d1-9ed4b9a397d7",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "product_management",
+    "level": "director",
+    "skills": [
+      "agentic workflows"
+    ],
+    "posted": "2026-12-16T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:befc39b2-6ac9-49ae-9ec8-f2867dd720ce",
     "companyId": "company_c0df3da73ab6a4f316b6352d5ded4778",
     "company": "HP",
@@ -5762,1944 +7697,6 @@
     "level": "senior",
     "skills": [],
     "posted": "2026-12-16T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:dbfbd0e3-1c8d-486a-99aa-2231fde04e21",
-    "companyId": "company_9a07434be71a9928b313a764639073c9",
-    "company": "Hewlett Packard Enterprise",
-    "companyDomain": "hpe.com",
-    "role": "Senior Product Manager – AMD Processors & CXL Devices",
-    "applyUrl": "https://www.landed.jobs/jobs/dbfbd0e3-1c8d-486a-99aa-2231fde04e21?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Adbfbd0e3-1c8d-486a-99aa-2231fde04e21",
-    "location": "Spring, TX · US",
-    "locations": [
-      "Spring, TX",
-      "US"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [
-      "product strategy",
-      "go"
-    ],
-    "posted": "2026-12-16T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$74.2B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:e578bd3e-1c7e-448e-b822-516cf9fe674b",
-    "companyId": "company_7505a4e1b0157a83a8154a701374352c",
-    "company": "Q2 Holdings",
-    "companyDomain": "q2.com",
-    "role": "Senior Product Owner",
-    "applyUrl": "https://www.landed.jobs/jobs/e578bd3e-1c7e-448e-b822-516cf9fe674b?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Ae578bd3e-1c7e-448e-b822-516cf9fe674b",
-    "location": "Cary, NC +3",
-    "locations": [
-      "Cary, NC",
-      "Lincoln, NE",
-      "Austin, TX",
-      "Charlotte, NC"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [
-      "LLM",
-      "SQL"
-    ],
-    "posted": "2026-12-16T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$3.8B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:f5c11ac4-5532-4964-a824-fa7ef8349b37",
-    "companyId": "company_d2df6e8a4ab3e118a8777b97ade0ba94",
-    "company": "Mastercard",
-    "companyDomain": "mastercard.com",
-    "role": "Director, Product Commercialization",
-    "applyUrl": "https://www.landed.jobs/jobs/f5c11ac4-5532-4964-a824-fa7ef8349b37?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Af5c11ac4-5532-4964-a824-fa7ef8349b37",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "director",
-    "skills": [],
-    "posted": "2026-12-16T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:3f59495b-a128-4afa-99ad-df4b972d8e94",
-    "companyId": "company_26b9cccfe247fdbad310d5b6fa03f8f0",
-    "company": "Docker, Inc",
-    "companyDomain": "docker.com",
-    "role": "Senior Principal Product Manager, Enterprise Cloud & Hybrid Offerings",
-    "applyUrl": "https://www.landed.jobs/jobs/3f59495b-a128-4afa-99ad-df4b972d8e94?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A3f59495b-a128-4afa-99ad-df4b972d8e94",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Seattle, WA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "product_management",
-    "level": "principal",
-    "skills": [
-      "Docker"
-    ],
-    "posted": "2026-12-15T22:28:58.620Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$2.1B valuation",
-      "Series C"
-    ]
-  },
-  {
-    "dedupeKey": "job:cf027a5f-63cc-4a6f-8a2a-43c171b08a75",
-    "companyId": "company_75bfd51f25521a9f6db5e5e8b6b0fc4b",
-    "company": "BAE Systems",
-    "companyDomain": "baesystems.com",
-    "role": "Technical Director - Commerical Flight Controls Systems",
-    "applyUrl": "https://www.landed.jobs/jobs/cf027a5f-63cc-4a6f-8a2a-43c171b08a75?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Acf027a5f-63cc-4a6f-8a2a-43c171b08a75",
-    "location": "Endicott, NY +3",
-    "locations": [
-      "Endicott, NY",
-      "Cedar Rapids, IA",
-      "Redmond, WA",
-      "Austin, TX"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "director",
-    "skills": [],
-    "posted": "2026-12-15T22:03:51.526Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:19831ea7-49c0-424b-bc23-c6a9ecbd26c7",
-    "companyId": "company_193d757da2b3350e203dd237deeb859f",
-    "company": "Lucid Motors",
-    "companyDomain": "lucidmotors.com",
-    "role": "Staff, Product Manager, Sales, Service and Commerce",
-    "applyUrl": "https://www.landed.jobs/jobs/19831ea7-49c0-424b-bc23-c6a9ecbd26c7?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A19831ea7-49c0-424b-bc23-c6a9ecbd26c7",
-    "location": "Newark, CA",
-    "locations": [
-      "Newark, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "staff",
-    "skills": [
-      "AWS",
-      "Figma",
-      "LLM",
-      "SQL"
-    ],
-    "posted": "2026-12-15T21:29:27.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$2.9B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:96f6be81-e730-48d1-8b87-a0696820da34",
-    "companyId": "company_220909dc28d23739fe4ba8eb6a06df6c",
-    "company": "Life360",
-    "companyDomain": "life360.com",
-    "role": "Senior Director, Product, Ads",
-    "applyUrl": "https://www.landed.jobs/jobs/96f6be81-e730-48d1-8b87-a0696820da34?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A96f6be81-e730-48d1-8b87-a0696820da34",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "product_management",
-    "level": "director",
-    "skills": [
-      "product strategy"
-    ],
-    "posted": "2026-12-15T21:26:59.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$6.5B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:798155a8-af1d-4bc9-a5ab-620222e98625",
-    "companyId": "company_9b192260b5b6c2bcefeca834e488f720",
-    "company": "Oscar Health",
-    "companyDomain": "hioscar.com",
-    "role": "Technical Product Manager Intern",
-    "applyUrl": "https://www.landed.jobs/jobs/798155a8-af1d-4bc9-a5ab-620222e98625?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A798155a8-af1d-4bc9-a5ab-620222e98625",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "intern",
-    "skills": [
-      "SQL"
-    ],
-    "posted": "2026-12-15T20:47:41.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$9.4B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:fa895981-bea8-45ee-8ff8-f45d1c4772ac",
-    "companyId": "company_7179c7d5d3b27af7565b05dc11f577ac",
-    "company": "AbbVie",
-    "companyDomain": "abbvie.com",
-    "role": "2027 Global Patient Safety Advanced Capabilities & AI Acceleration Intern",
-    "applyUrl": "https://www.landed.jobs/jobs/fa895981-bea8-45ee-8ff8-f45d1c4772ac?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Afa895981-bea8-45ee-8ff8-f45d1c4772ac",
-    "location": "North Chicago, IL",
-    "locations": [
-      "North Chicago, IL"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "intern",
-    "skills": [],
-    "posted": "2026-12-15T19:30:08.355Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:b45dc39d-1535-45a8-80b3-ddde2b9db826",
-    "companyId": "company_7179c7d5d3b27af7565b05dc11f577ac",
-    "company": "AbbVie",
-    "companyDomain": "abbvie.com",
-    "role": "2027 Combination Product Development Lab and Verification Intern",
-    "applyUrl": "https://www.landed.jobs/jobs/b45dc39d-1535-45a8-80b3-ddde2b9db826?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Ab45dc39d-1535-45a8-80b3-ddde2b9db826",
-    "location": "North Chicago, IL",
-    "locations": [
-      "North Chicago, IL"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "intern",
-    "skills": [],
-    "posted": "2026-12-15T19:05:33.658Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:0c466a7f-25a0-472c-ae54-806810573c5c",
-    "companyId": "company_5e71c745e9b173cdc74762fae31f70b1",
-    "company": "Akamai Technologies",
-    "companyDomain": "akamai.com",
-    "role": "Intern - Product Management",
-    "applyUrl": "https://www.landed.jobs/jobs/0c466a7f-25a0-472c-ae54-806810573c5c?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A0c466a7f-25a0-472c-ae54-806810573c5c",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "intern",
-    "skills": [
-      "go"
-    ],
-    "posted": "2026-12-15T18:51:29.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$15.1B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:d409d0a6-8f64-4bb8-8db0-0d1e4c99a633",
-    "companyId": "company_2b130566cf053de7af5f74ed086f7d0c",
-    "company": "Aledade",
-    "companyDomain": "aledade.com",
-    "role": "Director, Clinical AI, Remote",
-    "applyUrl": "https://www.landed.jobs/jobs/d409d0a6-8f64-4bb8-8db0-0d1e4c99a633?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Ad409d0a6-8f64-4bb8-8db0-0d1e4c99a633",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "product_management",
-    "level": "director",
-    "skills": [
-      "LLMs"
-    ],
-    "posted": "2026-12-15T17:15:40.335Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$3.5B valuation",
-      "Series F"
-    ]
-  },
-  {
-    "dedupeKey": "job:417e8cf2-6757-4b5b-9f1f-790cffb66c6b",
-    "companyId": "company_ece8842852f4adfda0ee01af376f1c60",
-    "company": "Iterative Health",
-    "companyDomain": "iterative.health",
-    "role": "Senior Product Manager, Patient Data",
-    "applyUrl": "https://www.landed.jobs/jobs/417e8cf2-6757-4b5b-9f1f-790cffb66c6b?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A417e8cf2-6757-4b5b-9f1f-790cffb66c6b",
-    "location": "Cambridge, MA +2",
-    "locations": [
-      "Cambridge, MA",
-      "New York City, NY",
-      "Southlake, TX"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-15T15:42:45.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$1B valuation",
-      "Series B"
-    ]
-  },
-  {
-    "dedupeKey": "job:3ce2b4ee-c62c-4043-ae50-95b1d55b74e1",
-    "companyId": "company_d1d80aa60720044acca1b07acae690c4",
-    "company": "Moloco",
-    "companyDomain": "moloco.com",
-    "role": "Group Product Manager, Supply",
-    "applyUrl": "https://www.landed.jobs/jobs/3ce2b4ee-c62c-4043-ae50-95b1d55b74e1?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A3ce2b4ee-c62c-4043-ae50-95b1d55b74e1",
-    "location": "Menlo Park, CA +2",
-    "locations": [
-      "Menlo Park, CA",
-      "New York City, NY",
-      "Seattle, WA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-15T14:07:19.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$1.5B valuation",
-      "Series C"
-    ]
-  },
-  {
-    "dedupeKey": "job:9fbbef67-016e-4edb-9997-efa86e00f9e5",
-    "companyId": "company_4e8e9bbc84b865db606ef05b6873ecd5",
-    "company": "Liftoff Mobile",
-    "companyDomain": "liftoff.io",
-    "role": "Staff Product Manager, Gen AI",
-    "applyUrl": "https://www.landed.jobs/jobs/9fbbef67-016e-4edb-9997-efa86e00f9e5?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A9fbbef67-016e-4edb-9997-efa86e00f9e5",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US",
-      "California, CA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "product_management",
-    "level": "staff",
-    "skills": [
-      "LLM",
-      "SQL"
-    ],
-    "posted": "2026-12-15T03:17:49.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$3.7B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:bf5f24f2-0ac3-4865-988c-07d1a9d86101",
-    "companyId": "company_b62e30e8b743399c39a38803c26347e3",
-    "company": "Dragos",
-    "companyDomain": "dragos.com",
-    "role": "Senior Product Manager, IT Device Identification and Support",
-    "applyUrl": "https://www.landed.jobs/jobs/bf5f24f2-0ac3-4865-988c-07d1a9d86101?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Abf5f24f2-0ac3-4865-988c-07d1a9d86101",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-15T01:54:10.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$1.7B valuation",
-      "Series D"
-    ]
-  },
-  {
-    "dedupeKey": "job:17c4970f-cd01-4625-b9df-e1faf81a9ecc",
-    "companyId": "company_e13396b2381453a8a61f98cea44f2af6",
-    "company": "Agilent",
-    "companyDomain": "agilent.com",
-    "role": "Digital Content Strategist/Architect",
-    "applyUrl": "https://www.landed.jobs/jobs/17c4970f-cd01-4625-b9df-e1faf81a9ecc?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A17c4970f-cd01-4625-b9df-e1faf81a9ecc",
-    "location": "Wilmington, DE · Santa Clara, CA",
-    "locations": [
-      "Wilmington, DE",
-      "Santa Clara, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "",
-    "skills": [
-      "go"
-    ],
-    "posted": "2026-12-15T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$39.1B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:2c3c21e4-014c-477e-ab7d-bdd588c8c7f0",
-    "companyId": "company_438cd59b0714655b3b128e2dff6daebc",
-    "company": "Cigna",
-    "companyDomain": "cigna.com",
-    "role": "Managing Director- Pharmacy Advancement",
-    "applyUrl": "https://www.landed.jobs/jobs/2c3c21e4-014c-477e-ab7d-bdd588c8c7f0?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A2c3c21e4-014c-477e-ab7d-bdd588c8c7f0",
-    "location": "Scottsdale, AZ +3",
-    "locations": [
-      "Scottsdale, AZ",
-      "Morris Plains, NJ",
-      "Raleigh, NC",
-      "St. Louis, MO"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "director",
-    "skills": [
-      "Product Strategy",
-      "agentic workflows"
-    ],
-    "posted": "2026-12-15T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:36621574-6d88-4ab8-9eed-e8eed5b20b9a",
-    "companyId": "company_44fa6b50c755aac9f8df7257aaa72246",
-    "company": "Samsung",
-    "companyDomain": "samsung.com",
-    "role": "Product Management Intern",
-    "applyUrl": "https://www.landed.jobs/jobs/36621574-6d88-4ab8-9eed-e8eed5b20b9a?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A36621574-6d88-4ab8-9eed-e8eed5b20b9a",
-    "location": "Plano, TX",
-    "locations": [
-      "Plano, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "intern",
-    "skills": [],
-    "posted": "2026-12-15T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$1.2T valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:39a440f2-a091-44bf-9396-417b193cd27f",
-    "companyId": "company_0b390856f26b184641aee4406f46078d",
-    "company": "PTC",
-    "companyDomain": "ptc.com",
-    "role": "Product Manager",
-    "applyUrl": "https://www.landed.jobs/jobs/39a440f2-a091-44bf-9396-417b193cd27f?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A39a440f2-a091-44bf-9396-417b193cd27f",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Boston, MA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "product_management",
-    "level": "mid",
-    "skills": [
-      "product management",
-      "design and manufacturing domain",
-      "SaaS/Cloud applications and methodologies"
-    ],
-    "posted": "2026-12-15T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$15.8B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:5d22ec87-4a43-4920-9afd-f6d87b3c3bc9",
-    "companyId": "company_6b8510ec45e00d4e449f6fac0c6ec511",
-    "company": "PayPal",
-    "companyDomain": "paypal.com",
-    "role": "Lead Product Manager - Venmo Lending",
-    "applyUrl": "https://www.landed.jobs/jobs/5d22ec87-4a43-4920-9afd-f6d87b3c3bc9?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A5d22ec87-4a43-4920-9afd-f6d87b3c3bc9",
-    "location": "New York City, NY +2",
-    "locations": [
-      "New York City, NY",
-      "Chicago, IL",
-      "San Jose, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-15T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$99.5B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:608a803b-547c-4b9e-b598-a2721e929f9b",
-    "companyId": "company_6b8510ec45e00d4e449f6fac0c6ec511",
-    "company": "PayPal",
-    "companyDomain": "paypal.com",
-    "role": "Manager, Technical Programs - Core Platforms",
-    "applyUrl": "https://www.landed.jobs/jobs/608a803b-547c-4b9e-b598-a2721e929f9b?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A608a803b-547c-4b9e-b598-a2721e929f9b",
-    "location": "San Jose, CA",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [
-      "product strategy"
-    ],
-    "posted": "2026-12-15T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$99.5B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:63d052a5-9b73-4579-a28e-80da0a90fb01",
-    "companyId": "company_c0df3da73ab6a4f316b6352d5ded4778",
-    "company": "HP",
-    "companyDomain": "hp.com",
-    "role": "Thin Client Product Manager",
-    "applyUrl": "https://www.landed.jobs/jobs/63d052a5-9b73-4579-a28e-80da0a90fb01?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A63d052a5-9b73-4579-a28e-80da0a90fb01",
-    "location": "Spring, TX",
-    "locations": [
-      "Spring, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-15T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$24.9B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:73a97f54-69ee-4aa0-9864-d22ad82d04dc",
-    "companyId": "company_1a0797dd59cd7665c4b3797b714138a4",
-    "company": "Brunswick Corp.",
-    "companyDomain": "brunswick.com",
-    "role": "Associate Product Manager",
-    "applyUrl": "https://www.landed.jobs/jobs/73a97f54-69ee-4aa0-9864-d22ad82d04dc?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A73a97f54-69ee-4aa0-9864-d22ad82d04dc",
-    "location": "Menomonee Falls, WI",
-    "locations": [
-      "Menomonee Falls, WI"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "mid",
-    "skills": [
-      "product strategy"
-    ],
-    "posted": "2026-12-15T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:af0434a6-60aa-4a03-8ce1-d06015185836",
-    "companyId": "company_bbecfd1732826939ae8d6354bd0bc941",
-    "company": "Sony",
-    "companyDomain": "sony.com",
-    "role": "Associate Product Manager",
-    "applyUrl": "https://www.landed.jobs/jobs/af0434a6-60aa-4a03-8ce1-d06015185836?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Aaf0434a6-60aa-4a03-8ce1-d06015185836",
-    "location": "San Diego, CA",
-    "locations": [
-      "San Diego, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-12-15T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$142B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:b8d9d040-74be-47aa-8138-445f5d77609b",
-    "companyId": "company_c9f11edc4e84b17e063df23e9ba34525",
-    "company": "SailPoint",
-    "companyDomain": "sailpoint.com",
-    "role": "Product Manager, Platform",
-    "applyUrl": "https://www.landed.jobs/jobs/b8d9d040-74be-47aa-8138-445f5d77609b?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Ab8d9d040-74be-47aa-8138-445f5d77609b",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "entry",
-    "skills": [
-      "product strategy"
-    ],
-    "posted": "2026-12-15T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$9.5B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:caf92649-d3ac-4088-bd66-5aa331f6b821",
-    "companyId": "company_bbecfd1732826939ae8d6354bd0bc941",
-    "company": "Sony",
-    "companyDomain": "sony.com",
-    "role": "Director, A&R Research & Analytics",
-    "applyUrl": "https://www.landed.jobs/jobs/caf92649-d3ac-4088-bd66-5aa331f6b821?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Acaf92649-d3ac-4088-bd66-5aa331f6b821",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "director",
-    "skills": [
-      "JavaScript",
-      "AWS",
-      "Python",
-      "SQL"
-    ],
-    "posted": "2026-12-15T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$142B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:cde6bb43-ac2f-4624-8e25-fede89c10d6b",
-    "companyId": "company_0b390856f26b184641aee4406f46078d",
-    "company": "PTC",
-    "companyDomain": "ptc.com",
-    "role": "Senior Principal Product Manager",
-    "applyUrl": "https://www.landed.jobs/jobs/cde6bb43-ac2f-4624-8e25-fede89c10d6b?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Acde6bb43-ac2f-4624-8e25-fede89c10d6b",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "product_management",
-    "level": "principal",
-    "skills": [],
-    "posted": "2026-12-15T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$15.8B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:df12897d-30fc-4896-a7ec-3995740c092e",
-    "companyId": "company_6740a0e6dd230350eae2c785d4105c9c",
-    "company": "ITW",
-    "companyDomain": "itw.com",
-    "role": "Product Manager",
-    "applyUrl": "https://www.landed.jobs/jobs/df12897d-30fc-4896-a7ec-3995740c092e?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Adf12897d-30fc-4896-a7ec-3995740c092e",
-    "location": "Norwood, MA",
-    "locations": [
-      "Norwood, MA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-12-15T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:f04ac0f9-58f5-4b67-aa31-dd072ae17d48",
-    "companyId": "company_6c30eda6a0937246c560727512cf8afb",
-    "company": "CoStar Group",
-    "companyDomain": "costargroup.com",
-    "role": "Principal Product Manager, AI Products, Visual Lease & CoStar Real Estate Manager",
-    "applyUrl": "https://www.landed.jobs/jobs/f04ac0f9-58f5-4b67-aa31-dd072ae17d48?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Af04ac0f9-58f5-4b67-aa31-dd072ae17d48",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [
-      "AI-enabled tools",
-      "enterprise SaaS",
-      "workflow automation",
-      "document intelligence",
-      "data extraction",
-      "search",
-      "recommendation",
-      "analytics"
-    ],
-    "posted": "2026-12-15T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$11.7B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:8a1bf7b6-d855-435d-beaa-de1b090e4e16",
-    "companyId": "company_226a24c1607086b96a839715378894e7",
-    "company": "Lyft",
-    "companyDomain": "lyft.com",
-    "role": "Senior Product Manager, Rider Products & Experience",
-    "applyUrl": "https://www.landed.jobs/jobs/8a1bf7b6-d855-435d-beaa-de1b090e4e16?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A8a1bf7b6-d855-435d-beaa-de1b090e4e16",
-    "location": "San Francisco, CA · New York City, NY",
-    "locations": [
-      "San Francisco, CA",
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-14T21:23:00.233Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$6B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:0b8b31b5-4a3b-4a76-9220-36689f95a2f7",
-    "companyId": "company_226a24c1607086b96a839715378894e7",
-    "company": "Lyft",
-    "companyDomain": "lyft.com",
-    "role": "Senior Product Manager, Rider Products & Experience",
-    "applyUrl": "https://www.landed.jobs/jobs/0b8b31b5-4a3b-4a76-9220-36689f95a2f7?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A0b8b31b5-4a3b-4a76-9220-36689f95a2f7",
-    "location": "New York City, NY · San Francisco, CA",
-    "locations": [
-      "New York City, NY",
-      "San Francisco, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-14T21:23:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$6B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:af23039c-e8fc-4e70-ac3f-e2e9a9405787",
-    "companyId": "company_226a24c1607086b96a839715378894e7",
-    "company": "Lyft",
-    "companyDomain": "lyft.com",
-    "role": "Senior Product Manager, Rider Products & Experience",
-    "applyUrl": "https://www.landed.jobs/jobs/af23039c-e8fc-4e70-ac3f-e2e9a9405787?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Aaf23039c-e8fc-4e70-ac3f-e2e9a9405787",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-14T21:22:58.030Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$6B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:d94aa8d1-8fb1-436c-8d77-83b50bad5906",
-    "companyId": "company_0d5618ce90e6d511b92ee2b7fb513a52",
-    "company": "Entrata",
-    "companyDomain": "entrata.com",
-    "role": "Senior Product Manager",
-    "applyUrl": "https://www.landed.jobs/jobs/d94aa8d1-8fb1-436c-8d77-83b50bad5906?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Ad94aa8d1-8fb1-436c-8d77-83b50bad5906",
-    "location": "Lehi, UT",
-    "locations": [
-      "Lehi, UT"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [
-      "LLM"
-    ],
-    "posted": "2026-12-14T21:01:37.210Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "TrueUp Real Estate Tech 50",
-      "$4B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:8317adc6-e6da-4f3f-b6b8-1b5cb0741f0d",
-    "companyId": "company_a49f5fecbfe68fccca83d08decc022d9",
-    "company": "Traba",
-    "companyDomain": "traba.work",
-    "role": "Senior Product Manager (AI Agents)",
-    "applyUrl": "https://www.landed.jobs/jobs/8317adc6-e6da-4f3f-b6b8-1b5cb0741f0d?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A8317adc6-e6da-4f3f-b6b8-1b5cb0741f0d",
-    "location": "New York City, NY · San Francisco, CA",
-    "locations": [
-      "New York City, NY",
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [
-      "product requirements",
-      "ML teams",
-      "AI-native products",
-      "customer-facing agent systems",
-      "AI tools",
-      "modern AI systems"
-    ],
-    "posted": "2026-12-14T20:23:21.671Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$120M valuation",
-      "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:78a6cc64-224f-4760-983c-aade93074f4d",
-    "companyId": "company_7179c7d5d3b27af7565b05dc11f577ac",
-    "company": "AbbVie",
-    "companyDomain": "abbvie.com",
-    "role": "Associate Director, CRM Product Owner",
-    "applyUrl": "https://www.landed.jobs/jobs/78a6cc64-224f-4760-983c-aade93074f4d?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A78a6cc64-224f-4760-983c-aade93074f4d",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "director",
-    "skills": [],
-    "posted": "2026-12-14T19:28:36.322Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:17365de7-ad22-4bbc-9cab-f6305f9db9ae",
-    "companyId": "company_eca5d73d958e4a5a5e5c6539cab9174b",
-    "company": "Sparkles (YC W26)",
-    "companyDomain": "sparkles.dev",
-    "role": "Senior Product Manager, Cloud, AI & Strategic Partnerships",
-    "applyUrl": "https://www.landed.jobs/jobs/17365de7-ad22-4bbc-9cab-f6305f9db9ae?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A17365de7-ad22-4bbc-9cab-f6305f9db9ae",
-    "location": "Toronto, Canada +2",
-    "locations": [
-      "Toronto, Canada",
-      "Germany",
-      "Santa Clara, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [
-      "cloud marketplace offerings",
-      "PRDs",
-      "EPICs",
-      "user stories",
-      "Agile product execution",
-      "Azure Marketplace",
-      "AWS Marketplace",
-      "Google Cloud Marketplace",
-      "AWS ISV Accelerate",
-      "Azure"
-    ],
-    "posted": "2026-12-14T19:20:26.789Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "YC W26",
-      "Seed"
-    ]
-  },
-  {
-    "dedupeKey": "job:14e419db-dfa6-4d2b-a65f-a76af2d6fe99",
-    "companyId": "company_05f8fb07cbe2c6d60b9071f44b093238",
-    "company": "Letterdrop",
-    "companyDomain": "letterdrop.com",
-    "role": "Principal Product Manager (Design)",
-    "applyUrl": "https://www.landed.jobs/jobs/14e419db-dfa6-4d2b-a65f-a76af2d6fe99?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A14e419db-dfa6-4d2b-a65f-a76af2d6fe99",
-    "location": "🌐 Remote (Canada, US)",
-    "locations": [
-      "Remote"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "product_management",
-    "level": "principal",
-    "skills": [
-      "AI agents"
-    ],
-    "posted": "2026-12-14T18:11:53.306Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "YC W20",
-      "Seed"
-    ]
-  },
-  {
-    "dedupeKey": "job:82059d41-c6c2-40fe-88fb-94f7c5a6734c",
-    "companyId": "company_75bfd51f25521a9f6db5e5e8b6b0fc4b",
-    "company": "BAE Systems",
-    "companyDomain": "baesystems.com",
-    "role": "Technical Director - Engine Controls Systems",
-    "applyUrl": "https://www.landed.jobs/jobs/82059d41-c6c2-40fe-88fb-94f7c5a6734c?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A82059d41-c6c2-40fe-88fb-94f7c5a6734c",
-    "location": "Endicott, NY +3",
-    "locations": [
-      "Endicott, NY",
-      "Cedar Rapids, IA",
-      "Austin, TX",
-      "Fort Wayne, IN"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "director",
-    "skills": [],
-    "posted": "2026-12-14T18:08:12.343Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:0c8354f9-f829-404f-bb57-de3a3496b1c3",
-    "companyId": "company_10e3b0d05fdf90facbf943b783cb8264",
-    "company": "Fivetran",
-    "companyDomain": "fivetran.com",
-    "role": "Staff Product Manager, Hybrid Deployment",
-    "applyUrl": "https://www.landed.jobs/jobs/0c8354f9-f829-404f-bb57-de3a3496b1c3?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A0c8354f9-f829-404f-bb57-de3a3496b1c3",
-    "location": "Oakland, CA",
-    "locations": [
-      "Oakland, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "staff",
-    "skills": [
-      "dbt",
-      "observability",
-      "SQL",
-      "PostgreSQL",
-      "Snowflake",
-      "BigQuery",
-      "Databricks",
-      "AWS",
-      "Azure"
-    ],
-    "posted": "2026-12-14T17:14:05.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$5.6B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:04dc1ada-a392-4355-80ec-8c5055cb7a96",
-    "companyId": "company_da51505795a3f650af3f7423264a3526",
-    "company": "Motorola Solutions",
-    "companyDomain": "motorolasolutions.com",
-    "role": "Product Management",
-    "applyUrl": "https://www.landed.jobs/jobs/04dc1ada-a392-4355-80ec-8c5055cb7a96?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A04dc1ada-a392-4355-80ec-8c5055cb7a96",
-    "location": "Chicago, IL",
-    "locations": [
-      "Chicago, IL"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "",
-    "skills": [],
-    "posted": "2026-12-14T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:20b7a283-f2f7-4ba5-8a2a-c423f6143c46",
-    "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
-    "company": "Capital One",
-    "companyDomain": "capitalone.com",
-    "role": "Manager, Product Manager - Small Business Bank",
-    "applyUrl": "https://www.landed.jobs/jobs/20b7a283-f2f7-4ba5-8a2a-c423f6143c46?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A20b7a283-f2f7-4ba5-8a2a-c423f6143c46",
-    "location": "McLean, VA +2",
-    "locations": [
-      "McLean, VA",
-      "New York City, NY",
-      "Richmond, VA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-12-14T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:215c6167-e624-46a6-91a0-60f245d195b9",
-    "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
-    "company": "Capital One",
-    "companyDomain": "capitalone.com",
-    "role": "Senior Manager, Product Management - Lead Recoveries Data Modernization",
-    "applyUrl": "https://www.landed.jobs/jobs/215c6167-e624-46a6-91a0-60f245d195b9?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A215c6167-e624-46a6-91a0-60f245d195b9",
-    "location": "McLean, VA +2",
-    "locations": [
-      "McLean, VA",
-      "New York City, NY",
-      "Richmond, VA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [
-      "Product Strategy"
-    ],
-    "posted": "2026-12-14T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:24666b76-3583-47a9-b461-933900162e34",
-    "companyId": "company_03866735a7929b513430a27473f5caa7",
-    "company": "Fiserv",
-    "companyDomain": "fiserv.com",
-    "role": "Sr. Director, Product Management, PayFac",
-    "applyUrl": "https://www.landed.jobs/jobs/24666b76-3583-47a9-b461-933900162e34?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A24666b76-3583-47a9-b461-933900162e34",
-    "location": "Berkeley Heights, NJ · Georgia",
-    "locations": [
-      "Berkeley Heights, NJ",
-      "Georgia"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "director",
-    "skills": [],
-    "posted": "2026-12-14T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$28.8B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:2ce1a31f-5b8a-44da-8676-8f5dc1d822d2",
-    "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
-    "company": "Cisco",
-    "companyDomain": "cisco.com",
-    "role": "Engineering Product Manager",
-    "applyUrl": "https://www.landed.jobs/jobs/2ce1a31f-5b8a-44da-8676-8f5dc1d822d2?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A2ce1a31f-5b8a-44da-8676-8f5dc1d822d2",
-    "location": "San Jose, CA · Milpitas, CA",
-    "locations": [
-      "San Jose, CA",
-      "Milpitas, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "",
-    "skills": [
-      "Observability",
-      "AI agents",
-      "REST APIs"
-    ],
-    "posted": "2026-12-14T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:2fa2952f-168c-48f7-b1cc-446098d081b5",
-    "companyId": "company_d8aebc0a9913f5e085ee3299265b315c",
-    "company": "Adobe",
-    "companyDomain": "adobe.com",
-    "role": "2027 MBA University Graduate - Product Manager",
-    "applyUrl": "https://www.landed.jobs/jobs/2fa2952f-168c-48f7-b1cc-446098d081b5?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A2fa2952f-168c-48f7-b1cc-446098d081b5",
-    "location": "San Francisco, CA · New York City, NY",
-    "locations": [
-      "San Francisco, CA",
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "entry",
-    "skills": [
-      "analyze market trends",
-      "data-driven decisions",
-      "product requirements",
-      "user stories",
-      "roadmap recommendations",
-      "analytical and problem-solving skills",
-      "written and verbal communication skills",
-      "define use cases"
-    ],
-    "posted": "2026-12-14T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$99.5B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:35eb0b64-32d4-4dc0-ba61-f46d25650819",
-    "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
-    "company": "Capital One",
-    "companyDomain": "capitalone.com",
-    "role": "Manager, Product Manager-Small Business Bank Associate",
-    "applyUrl": "https://www.landed.jobs/jobs/35eb0b64-32d4-4dc0-ba61-f46d25650819?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A35eb0b64-32d4-4dc0-ba61-f46d25650819",
-    "location": "New York City, NY +2",
-    "locations": [
-      "New York City, NY",
-      "McLean, VA",
-      "Richmond, VA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-12-14T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:394c43b7-9bdb-497c-a834-20c39235fcf5",
-    "companyId": "company_f7c7888938d9e6732218edf477b3cfe5",
-    "company": "Entegris",
-    "companyDomain": "entegris.com",
-    "role": "Director, Product Management",
-    "applyUrl": "https://www.landed.jobs/jobs/394c43b7-9bdb-497c-a834-20c39235fcf5?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A394c43b7-9bdb-497c-a834-20c39235fcf5",
-    "location": "Colorado Springs, CO",
-    "locations": [
-      "Colorado Springs, CO"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "director",
-    "skills": [
-      "product strategy"
-    ],
-    "posted": "2026-12-14T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$18.2B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:3aa172cf-6234-49db-a73a-8a4dbd24bf12",
-    "companyId": "company_7349adb1e0982b0b117b6ca1bd096c75",
-    "company": "Trimble",
-    "companyDomain": "trimble.com",
-    "role": "Senior Director of Product, Agentic Business Systems & Surfaces",
-    "applyUrl": "https://www.landed.jobs/jobs/3aa172cf-6234-49db-a73a-8a4dbd24bf12?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A3aa172cf-6234-49db-a73a-8a4dbd24bf12",
-    "location": "Westminster, CO +4",
-    "locations": [
-      "Westminster, CO",
-      "Seattle, WA",
-      "Lake Oswego, OR",
-      "Alpharetta, GA",
-      "Austin, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "director",
-    "skills": [
-      "agentic workflows"
-    ],
-    "posted": "2026-12-14T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$13.2B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:408fba91-44d7-4ce4-88cd-4fa34007cfc6",
-    "companyId": "company_67037bf0aa492bd826e82f670f46e6ba",
-    "company": "Nike",
-    "companyDomain": "nike.com",
-    "role": "Senior Product Line Manager, Basketball Apparel, Global Jordan",
-    "applyUrl": "https://www.landed.jobs/jobs/408fba91-44d7-4ce4-88cd-4fa34007cfc6?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A408fba91-44d7-4ce4-88cd-4fa34007cfc6",
-    "location": "Beaverton, OR",
-    "locations": [
-      "Beaverton, OR"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-14T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:440fdd37-0a52-4574-8db0-8f4c0dd940fc",
-    "companyId": "company_1d67bbc9737b3cd194e4b9fa31509887",
-    "company": "Workday",
-    "companyDomain": "workday.com",
-    "role": "Principal Product Manager, Context & Semantics – Data Cloud",
-    "applyUrl": "https://www.landed.jobs/jobs/440fdd37-0a52-4574-8db0-8f4c0dd940fc?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A440fdd37-0a52-4574-8db0-8f4c0dd940fc",
-    "location": "Pleasanton, CA",
-    "locations": [
-      "Pleasanton, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "principal",
-    "skills": [
-      "AI agents"
-    ],
-    "posted": "2026-12-14T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$39.6B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:535adf16-603f-48d0-9cbe-68dca67772a9",
-    "companyId": "company_0325f6f722ed979eed78aa97134ebca6",
-    "company": "Constellation Software",
-    "companyDomain": "csisoftware.com",
-    "role": "Product Manager, Marketing",
-    "applyUrl": "https://www.landed.jobs/jobs/535adf16-603f-48d0-9cbe-68dca67772a9?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A535adf16-603f-48d0-9cbe-68dca67772a9",
-    "location": "Chicago, IL · Rochester, NY",
-    "locations": [
-      "Chicago, IL",
-      "Rochester, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-14T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$45.4B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:82348ab0-41e6-4587-9e12-03c8af3f1fd5",
-    "companyId": "company_0d97a44e579374045c03c74ab2a69a7a",
-    "company": "Global Payments",
-    "companyDomain": "globalpayments.com",
-    "role": "Product Manager, Integrated Gateways",
-    "applyUrl": "https://www.landed.jobs/jobs/82348ab0-41e6-4587-9e12-03c8af3f1fd5?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A82348ab0-41e6-4587-9e12-03c8af3f1fd5",
-    "location": "Georgia +3",
-    "locations": [
-      "Georgia",
-      "Louisville, KY",
-      "Oklahoma City, OK",
-      "Cincinnati, OH"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [
-      "product strategy",
-      "payment processing",
-      "PCI DSS"
-    ],
-    "posted": "2026-12-14T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$23B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:92e0985d-dee0-4074-b662-25799fb719e4",
-    "companyId": "company_da51505795a3f650af3f7423264a3526",
-    "company": "Motorola Solutions",
-    "companyDomain": "motorolasolutions.com",
-    "role": "Product Manager, Computer-Aided Dispatch (CAD)",
-    "applyUrl": "https://www.landed.jobs/jobs/92e0985d-dee0-4074-b662-25799fb719e4?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A92e0985d-dee0-4074-b662-25799fb719e4",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-14T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:b91399e9-1e78-41a1-93d1-9ed4b9a397d7",
-    "companyId": "company_438cd59b0714655b3b128e2dff6daebc",
-    "company": "Cigna",
-    "companyDomain": "cigna.com",
-    "role": "AI Decision Intelligence Product Director",
-    "applyUrl": "https://www.landed.jobs/jobs/b91399e9-1e78-41a1-93d1-9ed4b9a397d7?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Ab91399e9-1e78-41a1-93d1-9ed4b9a397d7",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "product_management",
-    "level": "director",
-    "skills": [
-      "agentic workflows"
-    ],
-    "posted": "2026-12-14T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:cdcfcb0a-b4ad-456e-a61f-8babbf990d43",
-    "companyId": "company_03866735a7929b513430a27473f5caa7",
-    "company": "Fiserv",
-    "companyDomain": "fiserv.com",
-    "role": "Product Manager, Restaurants",
-    "applyUrl": "https://www.landed.jobs/jobs/cdcfcb0a-b4ad-456e-a61f-8babbf990d43?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Acdcfcb0a-b4ad-456e-a61f-8babbf990d43",
-    "location": "Sunnyvale, CA",
-    "locations": [
-      "Sunnyvale, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [
-      "product strategy",
-      "A/B testing"
-    ],
-    "posted": "2026-12-14T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$28.8B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:d13e0e8f-70a9-43db-b4ac-5146d7717472",
-    "companyId": "company_7349adb1e0982b0b117b6ca1bd096c75",
-    "company": "Trimble",
-    "companyDomain": "trimble.com",
-    "role": "Senior Director of Product, Machine Interfaces",
-    "applyUrl": "https://www.landed.jobs/jobs/d13e0e8f-70a9-43db-b4ac-5146d7717472?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Ad13e0e8f-70a9-43db-b4ac-5146d7717472",
-    "location": "Westminster, CO +4",
-    "locations": [
-      "Westminster, CO",
-      "Seattle, WA",
-      "Lake Oswego, OR",
-      "Alpharetta, GA",
-      "Austin, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "director",
-    "skills": [
-      "AI agents",
-      "product strategy"
-    ],
-    "posted": "2026-12-14T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$13.2B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:f43006da-82a7-40c7-8a1c-ee8cc8b47516",
-    "companyId": "company_1d67bbc9737b3cd194e4b9fa31509887",
-    "company": "Workday",
-    "companyDomain": "workday.com",
-    "role": "Director Product Management - Leader Enablement & Coaching",
-    "applyUrl": "https://www.landed.jobs/jobs/f43006da-82a7-40c7-8a1c-ee8cc8b47516?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Af43006da-82a7-40c7-8a1c-ee8cc8b47516",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US",
-      "Atlanta, GA",
-      "Boulder, CO",
-      "Pleasanton, CA",
-      "San Francisco, CA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "product_management",
-    "level": "director",
-    "skills": [],
-    "posted": "2026-12-14T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$39.6B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:29a5c6ba-bd15-489f-a545-d08d98284d29",
-    "companyId": "company_dad89edc13a5d431879b8f6b131f6718",
-    "company": "Formlabs",
-    "companyDomain": "formlabs.com",
-    "role": "Product Champion",
-    "applyUrl": "https://www.landed.jobs/jobs/29a5c6ba-bd15-489f-a545-d08d98284d29?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A29a5c6ba-bd15-489f-a545-d08d98284d29",
-    "location": "Somerville, MA",
-    "locations": [
-      "Somerville, MA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "",
-    "skills": [],
-    "posted": "2026-12-13T18:01:33.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$2B valuation",
-      "Series E"
-    ]
-  },
-  {
-    "dedupeKey": "job:bc5e8037-1333-4c59-b66e-f39aea356c68",
-    "companyId": "company_dad89edc13a5d431879b8f6b131f6718",
-    "company": "Formlabs",
-    "companyDomain": "formlabs.com",
-    "role": "Product Owner",
-    "applyUrl": "https://www.landed.jobs/jobs/bc5e8037-1333-4c59-b66e-f39aea356c68?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Abc5e8037-1333-4c59-b66e-f39aea356c68",
-    "location": "Somerville, MA",
-    "locations": [
-      "Somerville, MA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-12-13T17:58:53.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$2B valuation",
-      "Series E"
-    ]
-  },
-  {
-    "dedupeKey": "job:a4d586e9-5e16-43d8-a1fe-df8c3b06648e",
-    "companyId": "company_e220ecbe25007b5a5ef4476b51fc43cd",
-    "company": "Pinterest",
-    "companyDomain": "pinterest.com",
-    "role": "Product Manager Intern 2027 (USA)",
-    "applyUrl": "https://www.landed.jobs/jobs/a4d586e9-5e16-43d8-a1fe-df8c3b06648e?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Aa4d586e9-5e16-43d8-a1fe-df8c3b06648e",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "intern",
-    "skills": [],
-    "posted": "2026-12-12T00:13:54.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$13.4B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:40469c2c-8fb4-451f-aa92-c39470472aaa",
-    "companyId": "company_1fb60306dfee429de8a4090c4d118342",
-    "company": "Expedia",
-    "companyDomain": "expediagroup.com",
-    "role": "Senior Product Manager, AI Builder Experiences",
-    "applyUrl": "https://www.landed.jobs/jobs/40469c2c-8fb4-451f-aa92-c39470472aaa?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A40469c2c-8fb4-451f-aa92-c39470472aaa",
-    "location": "Seattle, WA",
-    "locations": [
-      "Seattle, WA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [
-      "API design",
-      "LLMs",
-      "RAG",
-      "prompt engineering"
-    ],
-    "posted": "2026-12-12T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$35.4B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:803a99d9-bae0-47e0-b192-c9711e2c2463",
-    "companyId": "company_1fb60306dfee429de8a4090c4d118342",
-    "company": "Expedia",
-    "companyDomain": "expediagroup.com",
-    "role": "Product Manager III, AI Builder Experiences",
-    "applyUrl": "https://www.landed.jobs/jobs/803a99d9-bae0-47e0-b192-c9711e2c2463?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A803a99d9-bae0-47e0-b192-c9711e2c2463",
-    "location": "Seattle, WA",
-    "locations": [
-      "Seattle, WA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [
-      "API design",
-      "LLMs",
-      "RAG",
-      "prompt engineering"
-    ],
-    "posted": "2026-12-12T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$35.4B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:2a257a2a-054c-4f25-863e-7e2658e01a27",
-    "companyId": "company_e7f187fbb6667bf9e14653e50eb33afc",
-    "company": "Pair Team",
-    "companyDomain": "pairteam.com",
-    "role": "Principal Product Manager",
-    "applyUrl": "https://www.landed.jobs/jobs/2a257a2a-054c-4f25-863e-7e2658e01a27?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A2a257a2a-054c-4f25-863e-7e2658e01a27",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "product_management",
-    "level": "principal",
-    "skills": [],
-    "posted": "2026-12-11T23:52:54.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "YC S19",
-      "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:31d51c57-ad01-4bb2-b213-2917cabe7245",
-    "companyId": "company_d6b71432b35460207290579deb2613c4",
-    "company": "EarnIn",
-    "companyDomain": "earnin.com",
-    "role": "Senior Product Manager (Payroll)",
-    "applyUrl": "https://www.landed.jobs/jobs/31d51c57-ad01-4bb2-b213-2917cabe7245?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A31d51c57-ad01-4bb2-b213-2917cabe7245",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-11T23:38:59.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$800M valuation",
-      "Series C"
-    ]
-  },
-  {
-    "dedupeKey": "job:28f1320d-d5fa-433c-b7c4-b8c5121c4216",
-    "companyId": "company_0066d424c369cc03d95c3257235e004e",
-    "company": "Chime",
-    "companyDomain": "chime.com",
-    "role": "Principal Product Manager, Underwriting & Credit Decisioning",
-    "applyUrl": "https://www.landed.jobs/jobs/28f1320d-d5fa-433c-b7c4-b8c5121c4216?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A28f1320d-d5fa-433c-b7c4-b8c5121c4216",
-    "location": "Chicago, IL · San Francisco, CA",
-    "locations": [
-      "Chicago, IL",
-      "San Francisco, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "principal",
-    "skills": [
-      "product discovery",
-      "model deployment"
-    ],
-    "posted": "2026-12-11T23:17:46.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$8.8B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:b9a075d2-64e3-4e32-bb0f-04249b66d885",
-    "companyId": "company_3858065f9699d14a4d37610612bd2517",
-    "company": "Engine",
-    "companyDomain": "engine.com",
-    "role": "Head of Product, Engine X",
-    "applyUrl": "https://www.landed.jobs/jobs/b9a075d2-64e3-4e32-bb0f-04249b66d885?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Ab9a075d2-64e3-4e32-bb0f-04249b66d885",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "director",
-    "skills": [
-      "go"
-    ],
-    "posted": "2026-12-11T21:12:22.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$2.1B valuation",
-      "Series C"
-    ]
-  },
-  {
-    "dedupeKey": "job:fef7e3e1-d501-44a5-a837-faf2ac90c109",
-    "companyId": "company_abb18c347e8359b8fad9de662c923998",
-    "company": "Tenable",
-    "companyDomain": "tenable.com",
-    "role": "Product Manager - Hexa AI",
-    "applyUrl": "https://www.landed.jobs/jobs/fef7e3e1-d501-44a5-a837-faf2ac90c109?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3Afef7e3e1-d501-44a5-a837-faf2ac90c109",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "California - Remote - Bay Area"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [
-      "go",
-      "AI agents"
-    ],
-    "posted": "2026-12-11T21:00:14.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$3.6B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:521e459a-e7d3-4272-a4c5-49331e32ed90",
-    "companyId": "company_8ec808c0d1c1e9aa97273b4a7de23460",
-    "company": "Lightspeed",
-    "companyDomain": "lightspeedhq.com",
-    "role": "Director, Product Management (Payments)",
-    "applyUrl": "https://www.landed.jobs/jobs/521e459a-e7d3-4272-a4c5-49331e32ed90?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A521e459a-e7d3-4272-a4c5-49331e32ed90",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "New York City, NY",
-      "Boston, MA",
-      "New Jersey, NJ",
-      "Seattle, WA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "product_management",
-    "level": "director",
-    "skills": [
-      "microservices"
-    ],
-    "posted": "2026-12-11T19:41:13.407Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$1.9B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:68e4fff9-b5af-4d94-9d24-75f13a9fa489",
-    "companyId": "company_1206f0423c796e6112fe995f5e6ae40c",
-    "company": "commercetools",
-    "companyDomain": "commercetools.com",
-    "role": "Product Lead - Product Intelligence, Catalogue & AI",
-    "applyUrl": "https://www.landed.jobs/jobs/68e4fff9-b5af-4d94-9d24-75f13a9fa489?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A68e4fff9-b5af-4d94-9d24-75f13a9fa489",
-    "location": "London, UK · Boston, MA",
-    "locations": [
-      "London, UK",
-      "Boston, MA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-11T14:23:16.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$1.9B valuation",
-      "Series C"
-    ]
-  },
-  {
-    "dedupeKey": "job:6e92b1fc-9866-48fc-8391-0bfbf313272e",
-    "companyId": "company_ebf7b45253a48b166d04798ab607983f",
-    "company": "Wrapbook",
-    "companyDomain": "wrapbook.com",
-    "role": "Senior Product Manager II, Payroll Calculation & Experience (Remote, USA / Canada)",
-    "applyUrl": "https://www.landed.jobs/jobs/6e92b1fc-9866-48fc-8391-0bfbf313272e?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A6e92b1fc-9866-48fc-8391-0bfbf313272e",
-    "location": "🌐 Remote (Canada, US)",
-    "locations": [
-      "US",
-      "Canada"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-11T00:56:04.021Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$1B valuation",
-      "Series B"
-    ]
-  },
-  {
-    "dedupeKey": "job:46781df8-15b0-4e99-b499-a8322778ff13",
-    "companyId": "company_6d2d970b060ba33b02691ea5ee137ae8",
-    "company": "IonQ",
-    "companyDomain": "ionq.com",
-    "role": "Director, Product Management",
-    "applyUrl": "https://www.landed.jobs/jobs/46781df8-15b0-4e99-b499-a8322778ff13?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A46781df8-15b0-4e99-b499-a8322778ff13",
-    "location": "Santa Clara, CA",
-    "locations": [
-      "Santa Clara, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "director",
-    "skills": [
-      "go",
-      "product strategy"
-    ],
-    "posted": "2026-12-11T00:53:03.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$13.6B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:5e34ba89-54c2-4de4-9c7f-607091b45f2f",
-    "companyId": "company_0cce0f517f506ca463708bea9a8a78c5",
-    "company": "Tyler Technologies",
-    "companyDomain": "tylertech.com",
-    "role": "Associate Product Manager",
-    "applyUrl": "https://www.landed.jobs/jobs/5e34ba89-54c2-4de4-9c7f-607091b45f2f?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A5e34ba89-54c2-4de4-9c7f-607091b45f2f",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "product_management",
-    "level": "entry",
-    "skills": [],
-    "posted": "2026-12-11T00:27:11.306Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$13.1B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:0373001e-f4e0-4b2f-a457-7f4b003d7ac1",
-    "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
-    "company": "Cisco",
-    "companyDomain": "cisco.com",
-    "role": "Principal Product Management",
-    "applyUrl": "https://www.landed.jobs/jobs/0373001e-f4e0-4b2f-a457-7f4b003d7ac1?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A0373001e-f4e0-4b2f-a457-7f4b003d7ac1",
-    "location": "San Jose, CA · San Francisco, CA",
-    "locations": [
-      "San Jose, CA",
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "principal",
-    "skills": [
-      "Splunk Enterprise Security",
-      "Kafka",
-      "Kinesis",
-      "CIM",
-      "OCSF"
-    ],
-    "posted": "2026-12-11T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:136eae9b-4b70-4c33-91cb-2c51458ed882",
-    "companyId": "company_24c2b9e4b9000c3604d698b0098fe283",
-    "company": "Unity Technologies",
-    "companyDomain": "unity.com",
-    "role": "Senior Technical Product Manager, XR Graphics",
-    "applyUrl": "https://www.landed.jobs/jobs/136eae9b-4b70-4c33-91cb-2c51458ed882?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A136eae9b-4b70-4c33-91cb-2c51458ed882",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Washington, WA",
-      "California, CA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [
-      "product strategy"
-    ],
-    "posted": "2026-12-11T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$13.8B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:24927405-8545-4b9f-9bf7-27f19cd99860",
-    "companyId": "company_da51505795a3f650af3f7423264a3526",
-    "company": "Motorola Solutions",
-    "companyDomain": "motorolasolutions.com",
-    "role": "Director of Product Management - Tactical Communications & Integrated Solutions",
-    "applyUrl": "https://www.landed.jobs/jobs/24927405-8545-4b9f-9bf7-27f19cd99860?utm_source=github&utm_medium=referral&utm_campaign=github-product-manager-jobs&utm_content=job%3A24927405-8545-4b9f-9bf7-27f19cd99860",
-    "location": "Irvine, CA",
-    "locations": [
-      "Irvine, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "director",
-    "skills": [
-      "product strategy"
-    ],
-    "posted": "2026-12-11T00:00:00.000Z",
     "companyTier": "B",
     "companyBadges": [
       "Public"
